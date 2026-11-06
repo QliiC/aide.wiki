@@ -3,6 +3,7 @@
 * [[Sortie]]
 * [[Entrée]]
 * [[Broches]]
+* [[Communication]]
 * [[Contrôle]]
 * [[Opérateurs]]
 * [[Variables]]
