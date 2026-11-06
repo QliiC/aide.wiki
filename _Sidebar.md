@@ -1,12 +1,12 @@
-### 🚀 Commencer
+# Commencer
 * [[Accueil]]
 * [[Installation]]
 
-### 📚 Documentation
+# Documentation
 * [[Guide d'utilisation]]
 * [[Configuration avancée]]
 * [[Dépannage]]
 
-### 🤝 Communauté
+# Communauté
 * [[Contribuer au projet]]
 * [[Code de conduite]]
