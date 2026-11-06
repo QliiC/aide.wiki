@@ -1,8 +1,6 @@
 * [[Référence des blocs | Référence]]
 
 * [[Sortie]]
-  * [[allumer le LED | Sortie#allumer-le-LED]]
-
 * [[Entrée]]
 * [[Broches]]
 * [[Communication]]
