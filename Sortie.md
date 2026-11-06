@@ -89,3 +89,9 @@ Le menu des options du graphique permet de contrôler l'affichage des axes, d'im
 ![clear_graph.png](images/clear_graph.png)
 
 Supprime toutes les données du graphique et efface la fenêtre du graphique.
+
+### Exemple
+
+![clear_graph_example.png](images/clear_graph_example.png)
+
+[Télécharger l'exemple](https://microblocks.fun/run/microblocks.html#scripts=GP%20Scripts%0A%0Ascript%20369%2041%20%7B%0AwhenStarted%0Aforever%20%7B%0A%20%20repeat%20100%20%7B%0A%20%20%20%20nombre%20%3D%200%0A%20%20%20%20graphIt%20%280%20%2B%20%28random%201%2050%29%29%20%2850%20%2B%20%28random%201%2050%29%29%20%28100%20%2B%20%28random%201%2050%29%29%0A%20%20%7D%0A%20%20%27%5Bmisc%3AclearGraph%5D%27%0A%20%20waitMillis%201000%0A%7D%0A%7D%0A%0A)
