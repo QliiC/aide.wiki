@@ -16,7 +16,7 @@ Allume ou éteint la DEL centrale de la première rangée de l'affichage (or une
 
 La DEL de l'utilisateur est allumée et éteinte à des intervalles d'une seconde dans une boucle infinie.
 
-[Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_setuserled.ubp)
+[Télécharger l'exemple](https://microblocks.fun/run/microblocks.html#scripts=GP%20Scripts%0A%0Ascript%20350%2082%20%7B%0AwhenStarted%0Aforever%20%7B%0A%20%20setUserLED%20true%0A%20%20waitMillis%201000%0A%20%20setUserLED%20false%0A%20%20waitMillis%201000%0A%7D%0A%7D%0A%0A)
 
 ## dire
 
