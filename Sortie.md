@@ -1,6 +1,6 @@
 # Sortie
 
-## mettre la DEL de l'utilisateur à
+## allumer la LED
 
 ### Description
 
@@ -28,7 +28,7 @@ Affiche une bulle d'information contenant la valeur saisie dans le champ. Ce blo
 
 Le résultat de la variable `num` multipliée par 2 est affiché à l'aide du bloc **dire**.
 
-## tracer
+## graphique
 
 ### Description
 
