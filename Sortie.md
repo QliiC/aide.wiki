@@ -1,5 +1,7 @@
 # Sortie
 
+![menu_output_70p.png](images/menu_output_70p.png)
+
 ## allumer la LED
 
 ### Description
