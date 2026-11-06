@@ -1,12 +1,10 @@
-# Commencer
-* [[Accueil]]
-* [[Installation]]
+* [[Référence des blocs | Reference]]
 
-# Documentation
-* [[Guide d'utilisation]]
-* [[Configuration avancée]]
-* [[Dépannage]]
-
-# Communauté
-* [[Contribuer au projet]]
-* [[Code de conduite]]
+* [[Sortie]]
+* [[Entrée]]
+* [[Broches]]
+* [[Contrôle]]
+* [[Opérateurs]]
+* [[Variables]]
+* [[Données]]
+* [[Mes blocs]]
