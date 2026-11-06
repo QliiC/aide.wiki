@@ -24,13 +24,19 @@ La DEL de l'utilisateur est allumée et éteinte à des intervalles d'une second
 
 ![say.png](images/say.png)
 
-Affiche une bulle d'information contenant la valeur saisie dans le champ. Ce bloc peut être utilisé pour afficher n'importe quel type de données pris en charge par MicroBlocks. En plus de saisir directement des valeurs dans le champ, vous pouvez également y placer un bloc de variable. Si vous souhaitez afficher plusieurs données, cliquez simplement sur le triangle blanc pour ouvrir des champs supplémentaires. C'est l'un des principaux moyens d'aider au débogage du code.
+Affiche une bulle d'information contenant la valeur saisie dans le champ. 
+
+Ce bloc peut être utilisé pour afficher n'importe quel type de données pris en charge par MicroBlocks. En plus de saisir directement des valeurs dans le champ, vous pouvez également y placer un bloc de variable. Si vous souhaitez afficher plusieurs données, cliquez simplement sur le triangle blanc pour ouvrir des champs supplémentaires. 
+
+C'est l'un des principaux moyens d'aider au débogage du code.
 
 ### Exemple
 
 ![say_example.png](images/say_example.png)
 
-Le résultat de la variable `num` multipliée par 2 est affiché à l'aide du bloc **dire**.
+Le résultat de la variable `nombre` multipliée par 2 est affiché à l'aide du bloc **dire**.
+
+[Télécharger l'exemple](https://microblocks.fun/run/microblocks.html#scripts=GP%20Scripts%0A%0Ascript%20377%20102%20%7B%0AwhenStarted%0Anombre%20%3D%20100%0AsayIt%20%27Le%20r%C3%A9sultat%20est%27%20%28nombre%20%2A%202%29%0A%7D%0A%0A)
 
 ## graphique
 
