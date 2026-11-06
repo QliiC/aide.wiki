@@ -48,6 +48,8 @@ Affiche sous forme de graphique la valeur saisie dans le panneau d'affichage des
 
 Le bloc **tracer** affiche un graphique de nombres aléatoires de 1 à 10 tracés en continu. L'axe Y du graphique a été ajusté en position basse à l'aide du menu des options du graphique.
 
+[Télécharger l'exemple](https://microblocks.fun/run/microblocks.html#scripts=GP%20Scripts%0A%0Ascript%20367%2070%20%7B%0AwhenStarted%0Aforever%20%7B%0A%20%20nombre%20%3D%20%28random%201%20100%29%0A%20%20graphIt%20nombre%0A%7D%0A%7D%0A%0A)
+
 ### Panneau du graphique
 
 ![graphing_display_panel.png](images/graphing_display_panel.png)
