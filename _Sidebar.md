@@ -1,4 +1,4 @@
-* [[Référence des blocs | Reference]]
+* [[Référence des blocs | Référence]]
 
 * [[Sortie]]
 * [[Entrée]]
