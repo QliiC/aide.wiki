@@ -23,7 +23,7 @@ Un micrologiciel (firmware) MicroBlocks précompilé pour plusieurs autres carte
 
 [micro:bit](http://microbit.org)
 
-![](/fr/boards/microbit.png) ![](/fr/boards/microbitv2.png)
+![](/images/fr/boards/microbit.png) ![](/images/fr/boards/microbitv2.png)
 
 La carte micro:bit est l'une des cartes à microcontrôleur les plus populaires pour l'éducation. Plus de cinq millions de cartes micro:bit ont été distribuées dans plus de soixante pays ([ACM 2020](https://cacm.acm.org/magazines/2020/3/243028-the-bbc-microbit-from-the-u-k-to-the-world/fulltext)) et la [micro:bit Educational Foundation](https://microbit.org/about/) indiquait que plus de vingt millions d'élèves avaient utilisé des micro:bit en 2019. Ce nombre est encore plus élevé aujourd'hui.
 
@@ -37,9 +37,9 @@ MicroBlocks prend en charge à la fois la micro:bit d'origine et la nouvelle mic
 
 [Calliope mini](https://calliope.cc/en/calliope-mini/features)
 
-![](/fr/boards/calliope.png)
+![](/images/fr/boards/calliope.png)
 
-![](/fr/boards/calliopev3.png)
+![](/images/fr/boards/calliopev3.png)
 
 La Calliope mini est une variante allemande de la micro:bit, avec quelques modifications et extensions. Le changement le plus évident est la forme de la carte, optimisée pour une utilisation avec des pinces crocodiles. La Calliope mini dispose également d'un haut-parleur intégré, d'un microphone et d'une LED RGB. Bien qu'elle ne possède pas le connecteur latéral de la micro:bit, elle dispose de deux connecteurs Grove pour brancher des composants supplémentaires.
 
@@ -53,7 +53,7 @@ MicroBlocks prend en charge à la fois la Calliope mini d'origine (v1 et v1.3) e
 
 [Citilab ED1](https://market.citilab.eu/ca/producte/placa-ed1/)
 
-![](/fr/boards/ed1.png)
+![](/images/fr/boards/ed1.png)
 
 La carte ED1 et le [kit robotique](https://market.citilab.eu/ca/producte/kit-robotica-ed1/) associé ont été développés par le Citilab Cornellà EduLab spécifiquement pour l'enseignement primaire et secondaire. EduLab a animé des ateliers pour des milliers d'écoliers utilisant MicroBlocks sur l'ED1.
 
@@ -67,7 +67,7 @@ Enfin, l'ED1 prend en charge le WiFi. Grâce aux bibliothèques MicroBlocks, vou
 
 [CoCube](https://shop.innovadidactic.com/es/cocube/1711-cocube-robot.html) 90 € (environ 100 $-115 $)
 
-![](/fr/boards/cocube.png)
+![](/images/fr/boards/cocube.png)
 
 Le CoCube est un minuscule « robot de table » conçu pour fonctionner dans le peu d'espace disponible sur un bureau, à côté de l'ordinateur de l'utilisateur. Il dispose d'un écran couleur, d'un buzzer, de deux boutons, d'une batterie rechargeable, d'une connexion sans fil et d'un port pour des accessoires tels qu'une pince.
 
@@ -82,7 +82,7 @@ Le CoCube est récemment devenu disponible à la vente dans l'UE et devrait êtr
 
 [KidsIOT](https://kidsbits.cc/products/kidsbits-stem-electronic-building-blocks-development-board-for-esp32?VariantsId=10124) 16 $
 
-![](/fr/boards/kidsiot.jpg)
+![](/images/fr/boards/kidsiot.jpg)
 
 La carte KidsIOT dispose de capacités sans fil, d'un écran OLED monochrome 128x64, de deux ports pour servomoteurs et de neuf prises pour des [modules externes](https://kidsbits.cc/collections/stem-sensors). Les modules à code couleur se connectent à l'aide de câbles modulaires fiables et faciles à utiliser. La prise en charge de la carte KidsIOT et de ses modules est assurée par la bibliothèque MicroBlocks **KidsIOT**.
 

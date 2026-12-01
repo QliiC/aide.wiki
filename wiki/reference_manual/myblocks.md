@@ -9,14 +9,14 @@ dateCreated: 2020-12-17T18:55:48.127Z
 ---
 # Mes blocs {.tabset}
 
-| ![](/fr/reference_manual/menus/menu_myblocks_70p.png) | [![](/fr/reference_manual/myblocks/addcommand.png)](/fr/reference_manual/myblocks#ajouter-un-bloc-d-instruction) [![](/fr/reference_manual/myblocks/addrep.png)](/fr/reference_manual/myblocks#ajouter-un-bloc-rapporteur) |
+| ![](/images/fr/reference_manual/menus/menu_myblocks_70p.png) | [![](/images/fr/reference_manual/myblocks/addcommand.png)](/fr/reference_manual/myblocks#ajouter-un-bloc-d-instruction) [![](/images/fr/reference_manual/myblocks/addrep.png)](/fr/reference_manual/myblocks#ajouter-un-bloc-rapporteur) |
 | --- | --- |
 
 ## ajouter un bloc d'instruction {.tabset}
 
 ### Description
 
-![](/fr/reference_manual/myblocks/addcommand.png)  
+![](/images/fr/reference_manual/myblocks/addcommand.png)  
 Ce bloc est en réalité un bouton. Il lance le processus de création d'un bloc personnalisé (fonction).
 
 Ce bouton, tout comme le suivant dans cette catégorie, ne dispose pas d'onglet Exemple ni de téléchargements correspondants. À la place, les onglets fournissent des descriptions détaillées sur la façon d'utiliser ces processus pour créer d'autres blocs.
@@ -38,16 +38,16 @@ Avant d'examiner le processus de création d'un nouveau bloc personnalisé, pass
 Lorsque vous cliquez sur la partie violette du bloc chapeau « define » ou sur la partie bleu clair du bloc personnalisé, vous passez en mode édition. Ce mode est identifiable par le changement d'apparence des paramètres de l'en-tête, ainsi que par l'apparition de triangles blancs.
 
 **Bloc personnalisé - Vue normale :**  
- ![](/fr/reference_manual/myblocks/standardview.png)
+ ![](/images/fr/reference_manual/myblocks/standardview.png)
 
 **Bloc personnalisé - Vue d'édition :**  
- ![](/fr/reference_manual/myblocks/editview.png)
+ ![](/images/fr/reference_manual/myblocks/editview.png)
 
 Cliquer successivement sur la zone du bloc chapeau « define » permet d'entrer et de sortir du mode édition en toute sécurité.
 
 Parfois, cliquer sur les triangles blancs, sur un paramètre ou sur la zone bleu clair du bloc fait apparaître un bloc de paramètre flottant ou une image flottante du bloc personnalisé. Cela se produit généralement lorsque la souris bouge légèrement pendant le clic. Les blocs ainsi obtenus peuvent être supprimés sans risque en les faisant glisser vers la zone du menu des blocs. Vous pouvez également faire un clic droit sur ces images de blocs supplémentaires et les supprimer en sélectionnant « delete block ».
 
-![](/fr/reference_manual/myblocks/deletedups.png)
+![](/images/fr/reference_manual/myblocks/deletedups.png)
 
 **AJOUTER DES PARAMÈTRES ET DES ÉTIQUETTES**
 
@@ -55,7 +55,7 @@ Cela s'effectue en cliquant sur les triangles blancs latéraux sur le bloc d'en-
 
 Lorsque vous cliquez à nouveau sur le triangle noir après le paramètre, une petite fenêtre s'ouvre avec deux options : **label** (étiquette) et **input** (entrée).
 
-![](/fr/reference_manual/myblocks/headertypes.png)
+![](/images/fr/reference_manual/myblocks/headertypes.png)
 
 Sélectionner « input » ajoutera un autre paramètre. Sélectionner « label » ajoutera un champ d'étiquette.
 
@@ -79,28 +79,28 @@ Si des **espaces sont utilisés** lors de la création du nom de l'étiquette, l
 
 Si des **tirets bas sont utilisés** lors de la création du nom de l'étiquette, le nom obtenu sera traité comme une seule étiquette.
 
-![](/fr/reference_manual/myblocks/renamelabel.png)
+![](/images/fr/reference_manual/myblocks/renamelabel.png)
 
 Par conséquent, selon vos intentions, vous trouverez l'une ou l'autre méthode plus adaptée à vos besoins.
 
 Pour renommer un paramètre, cliquez sur la zone ovale marron du paramètre et saisissez un nouveau nom dans la fenêtre d'édition.
 
-![](/fr/reference_manual/myblocks/renameparameter.png)
+![](/images/fr/reference_manual/myblocks/renameparameter.png)
 
 **AFFICHER LE CONTENU D'UN BLOC PERSONNALISÉ**
 
 Une fois que vous avez créé un bloc personnalisé et fermé son en-tête et sa définition, il est automatiquement placé dans la zone de la Palette de blocs de la catégorie Mes blocs. Lorsque le bloc nouvellement créé se trouve dans la zone Mes blocs, il apparaît sous la forme d'un bloc d'instruction ou d'un bloc rapporteur correspondant à sa définition. Pour voir réellement les blocs qui composent la définition du bloc personnalisé, vous devez faire un clic droit sur le bloc dans la zone Mes blocs et sélectionner **show block definition** dans le menu.
 
-![](/fr/reference_manual/myblocks/showblockdefmenu.png)
+![](/images/fr/reference_manual/myblocks/showblockdefmenu.png)
 
 La sélection de cette option fera apparaître la définition du bloc personnalisé dans la Zone de scripts.
 
-![](/fr/reference_manual/myblocks/showblockdef.png)
+![](/images/fr/reference_manual/myblocks/showblockdef.png)
 
 Lorsque vous ne souhaitez plus afficher la définition de votre bloc personnalisé, vous pouvez simplement déplacer le script vers la zone de la Palette de blocs. Pour les définitions de Mes blocs, déplacer le script de définition vers cette zone NE LE SUPPRIMERA PAS, mais le masquera simplement.
 
 <video height="200" controls>
-  <source type="video/mp4" src="/fr/reference_manual/myblocks/myblocks_hide.mp4">
+  <source type="video/mp4" src="/images/fr/reference_manual/myblocks/myblocks_hide.mp4">
 </video>
 
 Pour supprimer réellement la définition du bloc personnalisé, vous devez sélectionner l'option de menu **delete block definition**.
@@ -111,11 +111,11 @@ Pour supprimer réellement la définition du bloc personnalisé, vous devez sél
 
 Lorsque vous cliquez sur le bouton ADD A CUSTOM BLOCK, une boîte de dialogue s'ouvre pour saisir le nom du bloc personnalisé.
 
-![](/fr/reference_manual/myblocks/nameblock.png)
+![](/images/fr/reference_manual/myblocks/nameblock.png)
 
 Après avoir cliqué sur le bouton OK, un en-tête de définition de bloc personnalisé est placé dans la zone de programmation.
 
-![](/fr/reference_manual/myblocks/newblock.png)
+![](/images/fr/reference_manual/myblocks/newblock.png)
 
 Désormais, tous les blocs de code qui composeront ce bloc personnalisé peuvent être placés sous le bloc d'en-tête, et ils feront partie de la nouvelle fonction programmée. Notez également qu'un nouveau bloc représentant la fonction personnalisée a été placé dans la fenêtre de la catégorie Mes blocs avec le nom par défaut `myBlock`. Ce nom par défaut peut être modifié. Reportez-vous aux Opérations courantes.
 
@@ -129,17 +129,17 @@ Pour savoir comment ajouter des paramètres, des étiquettes de texte pour les p
 
 Lorsqu'un paramètre est ajouté, MicroBlocks lui attribue un nom par défaut (foo, bar, etc.) et un type par défaut (number/string).
 
-![](/fr/reference_manual/myblocks/parametertypes.png)
+![](/images/fr/reference_manual/myblocks/parametertypes.png)
 
 Il existe cinq types de paramètres possibles : **number/string**, **number**, **string**, **boolean** et **color**. Ils sont disponibles sous forme de sélections dans le menu qui s'ouvre lorsque vous cliquez sur le petit triangle noir pointant vers le bas sur le bloc de paramètre ovale marron.
 
 Voici un exemple de définition de bloc personnalisé avec tous les types de paramètres utilisés et les étiquettes par défaut modifiées :
 
-![](/fr/reference_manual/myblocks/alltypesdefedit.png)
+![](/images/fr/reference_manual/myblocks/alltypesdefedit.png)
 
 Voici la vue du bloc personnalisé avec l'affichage résultant qu'il produit :
 
-![](/fr/reference_manual/myblocks/myblockwithresults.png)
+![](/images/fr/reference_manual/myblocks/myblockwithresults.png)
 
 **REMARQUEZ** que le nom de la fonction ressemble à **myBlock String**. En fait, le nom de la fonction est `myBlock`. `String` est le nom du premier paramètre. Cependant, comme MicroBlocks ne permet normalement pas de saisir une étiquette suivie d'une autre étiquette, il a fallu créer d'abord le paramètre `myName`, puis double-cliquer sur le nom de la fonction `myBlock` et ajouter « String » (espace String) à la fin.
 
@@ -147,7 +147,7 @@ Cette technique semble étrange, mais elle est tout à fait acceptable puisque l
 
 Voici à quoi cela ressemblera si vous tentez de créer un autre bloc personnalisé **myBlock** :
 
-![](/fr/reference_manual/myblocks/dupcustblocks.png)
+![](/images/fr/reference_manual/myblocks/dupcustblocks.png)
 
 #### Attribuer des valeurs par défaut aux paramètres
 
@@ -159,17 +159,17 @@ Les paramètres de valeur par défaut pour les types chaîne de caractères, nom
 
 Pour les paramètres de type couleur, la valeur par défaut de la couleur verte est affichée sous la forme `2342430`. Analysons cette valeur et voyons ce qu'elle représente.
 
-![](/fr/reference_manual/myblocks/blockwithcolor.png)
+![](/images/fr/reference_manual/myblocks/blockwithcolor.png)
 
 Si vous cliquez sur le cercle vert de couleur sur un bloc personnalisé, un panneau de couleur s'affiche et indique les valeurs décimales pour R=35, G=190, B=30 qui composent cette couleur verte particulière.
 
-![](/fr/reference_manual/myblocks/colorpanel.png)
+![](/images/fr/reference_manual/myblocks/colorpanel.png)
 
 Si chacune de ces valeurs décimales est convertie en son équivalent hexadécimal, on obtient :
 
 | **Couleur** | **Déc** | **Hex** | Valeur de couleur |
 | --- | --- | --- | --- |
-| **Rouge**<br>**Vert**<br>**Bleu** | 35<br>190<br>30 | 23<br>BE<br>1E | ![](/fr/reference_manual/myblocks/hexcolor_green.png) |
+| **Rouge**<br>**Vert**<br>**Bleu** | 35<br>190<br>30 | 23<br>BE<br>1E | ![](/images/fr/reference_manual/myblocks/hexcolor_green.png) |
 
 Lorsque ces trois nombres hexadécimaux sont placés à la suite dans l'ordre RGB, on obtient le nombre hexadécimal `0x23BE1E`. Et le nombre hexadécimal `0x23BE1E` converti en décimal donne `2342430`.
 
@@ -177,7 +177,7 @@ Lorsque ces trois nombres hexadécimaux sont placés à la suite dans l'ordre RG
 
 ### Description
 
-![](/fr/reference_manual/myblocks/addrep.png)  
+![](/images/fr/reference_manual/myblocks/addrep.png)  
 Ce bloc est un bouton. Il lance le processus de création d'un bloc personnalisé (fonction) capable de renvoyer un résultat (voir le bloc `RETURN` dans la catégorie CONTRÔLE).
 
 La principale différence entre cette opération et la précédente réside dans le fait que la définition du bloc personnalisé créée ici aura la capacité de **renvoyer** une valeur à l'aide du bloc **RETURN**.
@@ -193,13 +193,13 @@ Tous les autres aspects de la création et de l'édition d'un bloc personnalisé
 
 ### Renvoyer une valeur
 
-![](/fr/reference_manual/myblocks/myblock_reporter.png) ![](/fr/reference_manual/myblocks/myblock_reporter_result.png)
+![](/images/fr/reference_manual/myblocks/myblock_reporter.png) ![](/images/fr/reference_manual/myblocks/myblock_reporter_result.png)
 
 En vous référant au script ci-dessus, qui est une définition de bloc personnalisé de type RAPPORTEUR, vous verrez qu'il renvoie la valeur de la **variable locale de type chaîne `foo`** sous la forme `"my FOO is very strong!"`, lorsqu'il est exécuté. Avec des modifications mineures du type de variable, il pourrait également renvoyer une valeur de type **nombre, booléen ou couleur**.
 
 Bien que la valeur renvoyée dans l'exemple ci-dessus soit celle d'une variable locale, vous pouvez également utiliser un paramètre pour la définition du bloc, effectuer une opération dessus et renvoyer une valeur résultante. Cette option est illustrée ci-dessous :
 
-![](/fr/reference_manual/myblocks/myblock_reporter2.png) ![](/fr/reference_manual/myblocks/myblock_reporter_true.png) ![](/fr/reference_manual/myblocks/myblock_reporter_false.png)
+![](/images/fr/reference_manual/myblocks/myblock_reporter2.png) ![](/images/fr/reference_manual/myblocks/myblock_reporter_true.png) ![](/images/fr/reference_manual/myblocks/myblock_reporter_false.png)
 
 L'exemple ci-dessus est la même définition de bloc, mais avec un paramètre booléen. Le bloc renvoie un résultat basé sur la valeur du booléen : vrai ou faux.
 

@@ -9,14 +9,14 @@ dateCreated: 2020-12-17T18:53:07.008Z
 ---
 # OPÉRATEURS {.tabset}
 
-| ![](/fr/reference_manual/menus/menu_operators_70p.png) | [![](/fr/reference_manual/operators/add_50p.png)](/fr/reference_manual/operators#plus) [![](/fr/reference_manual/operators/sub_50p.png)](/fr/reference_manual/operators#moins) [![](/fr/reference_manual/operators/mult_50p.png)](/fr/reference_manual/operators#multiplier) [![](/fr/reference_manual/operators/div_50p.png)](/fr/reference_manual/operators#diviser) [![](/fr/reference_manual/operators/mod_50p.png)](/fr/reference_manual/operators#modulo)<br>[![](/fr/reference_manual/operators/abs_50p.png)](/fr/reference_manual/operators#abs) [![](/fr/reference_manual/operators/minimum_50p.png)](/fr/reference_manual/operators#min) [![](/fr/reference_manual/operators/maximum_50p.png)](/fr/reference_manual/operators#max) [![](/fr/reference_manual/operators/rand_50p.png)](/fr/reference_manual/operators#aleatoire) [![](/fr/reference_manual/operators/sum_50p.png)](/fr/reference_manual/operators#somme)<br>[![](/fr/reference_manual/operators/less_50p.png)](/fr/reference_manual/operators#inferieur-a) [![](/fr/reference_manual/operators/lessequal_50p.png)](/fr/reference_manual/operators#inferieur-ou-egal-a) [![](/fr/reference_manual/operators/equal_50p.png)](/fr/reference_manual/operators#egal-a) [![](/fr/reference_manual/operators/unequal_50p.png)](/fr/reference_manual/operators#different-de) [![](/fr/reference_manual/operators/greaterequal_50p.png)](/fr/reference_manual/operators#superieur-ou-egal-a) [![](/fr/reference_manual/operators/greater_50p.png)](/fr/reference_manual/operators#superieur-a)<br>[![](/fr/reference_manual/operators/bool_tf_50p.png)](/fr/reference_manual/operators#booleen-vrai/faux) [![](/fr/reference_manual/operators/bool_not_50p.png)](/fr/reference_manual/operators#non-booleen) [![](/fr/reference_manual/operators/bool_and_50p.png)](/fr/reference_manual/operators#et-booleen) [![](/fr/reference_manual/operators/bool_or_50p.png)](/fr/reference_manual/operators#ou-booleen) [![](/fr/reference_manual/operators/tostring_50p.png)](/fr/reference_manual/operators#tostring)<br>[![](/fr/reference_manual/operators/istype_50p.png)](/fr/reference_manual/operators#est-de-type) [![](/fr/reference_manual/operators/convert_50p.png)](/fr/reference_manual/operators#convertir) [![](/fr/reference_manual/operators/ternaryif_50p.png)](/fr/reference_manual/operators#si-ternaire)<br>[![](/fr/reference_manual/operators/rescale_50p.png)](/fr/reference_manual/operators#reechelonner) [![](/fr/reference_manual/operators/sqrt_50p.png)](/fr/reference_manual/operators#sqrt) [![](/fr/reference_manual/operators/arctan_50p.png)](/fr/reference_manual/operators#arctan)<br>[![](/fr/reference_manual/operators/hex_50p.png)](/fr/reference_manual/operators#hex) [![](/fr/reference_manual/operators/binary_50p.png)](/fr/reference_manual/operators#binaire) [![](/fr/reference_manual/operators/bitwise-and_50p.png)](/fr/reference_manual/operators#et-bit-a-bit) [![](/fr/reference_manual/operators/bitwise-or_50p.png)](/fr/reference_manual/operators#ou-bit-a-bit) [![](/fr/reference_manual/operators/bitwise-xor_50p.png)](/fr/reference_manual/operators#ou-exclusif-bit-a-bit) [![](/fr/reference_manual/operators/bitwise-not_50p.png)](/fr/reference_manual/operators#non-bit-a-bit) [![](/fr/reference_manual/operators/bitwise-lshift_50p.png)](/fr/reference_manual/operators#decalage-a-gauche-bit-a-bit) [![](/fr/reference_manual/operators/bitwise-rshift_50p.png)](/fr/reference_manual/operators#decalage-a-droite-bit-a-bit) |
+| ![](/images/fr/reference_manual/menus/menu_operators_70p.png) | [![](/images/fr/reference_manual/operators/add_50p.png)](/fr/reference_manual/operators#plus) [![](/images/fr/reference_manual/operators/sub_50p.png)](/fr/reference_manual/operators#moins) [![](/images/fr/reference_manual/operators/mult_50p.png)](/fr/reference_manual/operators#multiplier) [![](/images/fr/reference_manual/operators/div_50p.png)](/fr/reference_manual/operators#diviser) [![](/images/fr/reference_manual/operators/mod_50p.png)](/fr/reference_manual/operators#modulo)<br>[![](/images/fr/reference_manual/operators/abs_50p.png)](/fr/reference_manual/operators#abs) [![](/images/fr/reference_manual/operators/minimum_50p.png)](/fr/reference_manual/operators#min) [![](/images/fr/reference_manual/operators/maximum_50p.png)](/fr/reference_manual/operators#max) [![](/images/fr/reference_manual/operators/rand_50p.png)](/fr/reference_manual/operators#aleatoire) [![](/images/fr/reference_manual/operators/sum_50p.png)](/fr/reference_manual/operators#somme)<br>[![](/images/fr/reference_manual/operators/less_50p.png)](/fr/reference_manual/operators#inferieur-a) [![](/images/fr/reference_manual/operators/lessequal_50p.png)](/fr/reference_manual/operators#inferieur-ou-egal-a) [![](/images/fr/reference_manual/operators/equal_50p.png)](/fr/reference_manual/operators#egal-a) [![](/images/fr/reference_manual/operators/unequal_50p.png)](/fr/reference_manual/operators#different-de) [![](/images/fr/reference_manual/operators/greaterequal_50p.png)](/fr/reference_manual/operators#superieur-ou-egal-a) [![](/images/fr/reference_manual/operators/greater_50p.png)](/fr/reference_manual/operators#superieur-a)<br>[![](/images/fr/reference_manual/operators/bool_tf_50p.png)](/fr/reference_manual/operators#booleen-vrai/faux) [![](/images/fr/reference_manual/operators/bool_not_50p.png)](/fr/reference_manual/operators#non-booleen) [![](/images/fr/reference_manual/operators/bool_and_50p.png)](/fr/reference_manual/operators#et-booleen) [![](/images/fr/reference_manual/operators/bool_or_50p.png)](/fr/reference_manual/operators#ou-booleen) [![](/images/fr/reference_manual/operators/tostring_50p.png)](/fr/reference_manual/operators#tostring)<br>[![](/images/fr/reference_manual/operators/istype_50p.png)](/fr/reference_manual/operators#est-de-type) [![](/images/fr/reference_manual/operators/convert_50p.png)](/fr/reference_manual/operators#convertir) [![](/images/fr/reference_manual/operators/ternaryif_50p.png)](/fr/reference_manual/operators#si-ternaire)<br>[![](/images/fr/reference_manual/operators/rescale_50p.png)](/fr/reference_manual/operators#reechelonner) [![](/images/fr/reference_manual/operators/sqrt_50p.png)](/fr/reference_manual/operators#sqrt) [![](/images/fr/reference_manual/operators/arctan_50p.png)](/fr/reference_manual/operators#arctan)<br>[![](/images/fr/reference_manual/operators/hex_50p.png)](/fr/reference_manual/operators#hex) [![](/images/fr/reference_manual/operators/binary_50p.png)](/fr/reference_manual/operators#binaire) [![](/images/fr/reference_manual/operators/bitwise-and_50p.png)](/fr/reference_manual/operators#et-bit-a-bit) [![](/images/fr/reference_manual/operators/bitwise-or_50p.png)](/fr/reference_manual/operators#ou-bit-a-bit) [![](/images/fr/reference_manual/operators/bitwise-xor_50p.png)](/fr/reference_manual/operators#ou-exclusif-bit-a-bit) [![](/images/fr/reference_manual/operators/bitwise-not_50p.png)](/fr/reference_manual/operators#non-bit-a-bit) [![](/images/fr/reference_manual/operators/bitwise-lshift_50p.png)](/fr/reference_manual/operators#decalage-a-gauche-bit-a-bit) [![](/images/fr/reference_manual/operators/bitwise-rshift_50p.png)](/fr/reference_manual/operators#decalage-a-droite-bit-a-bit) |
 | --- | --- |
 
 ## plus {.tabset}
 
 ### Description
 
-![](/fr/reference_manual/operators/add.png)  
+![](/images/fr/reference_manual/operators/add.png)  
  L'addition (généralement représentée par le symbole plus +) est l'une des quatre opérations de base de l'arithmétique, les trois autres étant la soustraction, la multiplication et la division. L'addition de deux nombres entiers donne le **montant total** ou la **somme** de ces valeurs combinées.
 
 Par exemple, 3 + 2, qui se lit « 3 plus 2 », signifie que 3 et 2 sont additionnés, pour un total de 5. Par conséquent, la somme de 3 et 2 est 5 ; c'est-à-dire 3 + 2 = 5.
@@ -30,7 +30,7 @@ Add : 2 + 3 = 5
  Mul : 4 x 3 = 12  
  Div : 6 / 2 = 3
 
-![](/fr/reference_manual/operators/code_basic4.png)
+![](/images/fr/reference_manual/operators/code_basic4.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_basic4.ubp)
 
@@ -38,7 +38,7 @@ Add : 2 + 3 = 5
 
 ### Description
 
-![](/fr/reference_manual/operators/sub.png)  
+![](/images/fr/reference_manual/operators/sub.png)  
  La soustraction (représentée par le signe moins −) est l'une des quatre opérations arithmétiques avec l'addition, la multiplication et la division. La soustraction est une opération qui représente le retrait d'objets d'une collection.
 
 Par exemple, 5 − 2, qui se lit « 5 moins 2 », signifie 5 auquel on retire 2, ce qui donne un total de 3. Par conséquent, la **différence** entre 5 et 2 est 3 ; c'est-à-dire 5 − 2 = 3.
@@ -52,7 +52,7 @@ Add : 2 + 3 = 5
  Mul : 4 x 3 = 12  
  Div : 6 / 2 = 3
 
-![](/fr/reference_manual/operators/code_basic4.png)
+![](/images/fr/reference_manual/operators/code_basic4.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_basic4.ubp)
 
@@ -60,7 +60,7 @@ Add : 2 + 3 = 5
 
 ### Description
 
-![](/fr/reference_manual/operators/mult.png)  
+![](/images/fr/reference_manual/operators/mult.png)  
  La multiplication (souvent notée par le symbole × ou par un astérisque *) est l'une des quatre opérations mathématiques élémentaires de l'arithmétique, les autres étant l'addition, la soustraction et la division. Le résultat d'une opération de multiplication est appelé un **produit**.
 
 La multiplication de nombres entiers peut être considérée comme une addition répétée ; c'est-à-dire que la multiplication de deux nombres équivaut à additionner autant de copies de l'un d'eux, le **multiplicande**, que la quantité de l'autre, le **multiplicateur** ; les deux nombres peuvent être appelés **facteurs**.
@@ -80,7 +80,7 @@ Add : 2 + 3 = 5
  Mul : 4 x 3 = 12  
  Div : 6 / 2 = 3
 
-![](/fr/reference_manual/operators/code_basic4.png)
+![](/images/fr/reference_manual/operators/code_basic4.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_basic4.ubp)
 
@@ -88,7 +88,7 @@ Add : 2 + 3 = 5
 
 ### Description
 
-![](/fr/reference_manual/operators/div.png)  
+![](/images/fr/reference_manual/operators/div.png)  
  La division est l'une des quatre opérations de base de l'arithmétique. Les autres opérations sont l'addition, la soustraction et la multiplication. Ce qui est divisé est appelé le dividende, qui est divisé par le diviseur, et le résultat est appelé le **quotient**.
 
 À un niveau élémentaire, la division de deux nombres naturels est, parmi d'autres interprétations possibles, le processus permettant de calculer le nombre de fois qu'un nombre est contenu dans un autre. La division de nombres entiers peut être considérée comme une soustraction répétée, c'est-à-dire combien de fois un nombre peut être soustrait d'un autre.
@@ -109,7 +109,7 @@ Add : 2 + 3 = 5
  Mul : 4 x 3 = 12  
  Div : 6 / 2 = 3
 
-![](/fr/reference_manual/operators/code_basic4.png)
+![](/images/fr/reference_manual/operators/code_basic4.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_basic4.ubp)
 
@@ -117,26 +117,26 @@ Add : 2 + 3 = 5
 
 ### Description
 
-![](/fr/reference_manual/operators/mod.png)  
+![](/images/fr/reference_manual/operators/mod.png)  
  Le modulo (ou « mod ») est le reste de la division d'un nombre par un autre. Par exemple : 10 mod 3 égale 1, car 10 / 3 = 3 avec un reste de 1.
 
 ### Exemple
 
 La variable **num** reçoit un nombre aléatoire de 1 à 10. L'opération MOD est utilisée pour tester si le nombre est pair ou impair. Si le reste de l'opération **num** divisé par 2 donne 0, le nombre est pair, sinon il est impair.
 
-![](/fr/reference_manual/operators/code_mod.png)
+![](/images/fr/reference_manual/operators/code_mod.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_mod.ubp)
 
 ## abs
 
-![](/fr/reference_manual/operators/abs.png)
+![](/images/fr/reference_manual/operators/abs.png)
 
 Renvoie la valeur absolue du nombre donné (toujours >= 0).
 
 ## min
 
-![](/fr/reference_manual/operators/minimum.png)
+![](/images/fr/reference_manual/operators/minimum.png)
 
 Renvoie la plus petite des valeurs.
 
@@ -144,7 +144,7 @@ En utilisant le triangle noir vers la droite, des champs supplémentaires peuven
 
 ## max
 
-![](/fr/reference_manual/operators/maximum.png)
+![](/images/fr/reference_manual/operators/maximum.png)
 
 Renvoie la plus grande des valeurs.
 
@@ -154,7 +154,7 @@ En utilisant le triangle noir vers la droite, des champs supplémentaires peuven
 
 ### Description
 
-![](/fr/reference_manual/operators/rand.png)  
+![](/images/fr/reference_manual/operators/rand.png)  
  Renvoie un nombre aléatoire compris entre la première et la deuxième valeur spécifiées.
 
 ### Exemple
@@ -165,50 +165,50 @@ Ici, deux variables **heads** (face) et **tails** (pile) sont créées, ainsi qu
 
 Dans une boucle de 1000 répétitions, les comptes de pile et de face sont comptabilisés. Arbitrairement, 1 est compté comme face et 2 comme pile. Les résultats sont affichés à la fin.
 
-![](/fr/reference_manual/operators/code_rand.png)
+![](/images/fr/reference_manual/operators/code_rand.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_rand.ubp)
 
 ## somme
 
-![](/fr/reference_manual/operators/sum.png)
+![](/images/fr/reference_manual/operators/sum.png)
 
 Renvoie la somme des valeurs des arguments.  
  Vous pouvez cliquer sur le triangle vers la droite pour fournir plus d'un argument.
 
 ## inferieur a
 
-![](/fr/reference_manual/operators/less.png)
+![](/images/fr/reference_manual/operators/less.png)
 
 Renvoie vrai (true) si la première valeur est plus petite que la seconde.
 
 ## inferieur ou egal a
 
-![](/fr/reference_manual/operators/lessequal.png)
+![](/images/fr/reference_manual/operators/lessequal.png)
 
 Renvoie vrai (true) si la première valeur est inférieure ou égale à la seconde.
 
 ## egal a
 
-![](/fr/reference_manual/operators/equal.png)
+![](/images/fr/reference_manual/operators/equal.png)
 
 Renvoie vrai (true) si les deux valeurs sont égales.
 
 ## different de
 
-![](/fr/reference_manual/operators/unequal.png)
+![](/images/fr/reference_manual/operators/unequal.png)
 
 Renvoie vrai (true) si les deux valeurs ne sont pas égales.
 
 ## superieur ou egal a
 
-![](/fr/reference_manual/operators/greaterequal.png)
+![](/images/fr/reference_manual/operators/greaterequal.png)
 
 Renvoie vrai (true) si la première valeur est supérieure ou égale à la seconde.
 
 ## superieur a
 
-![](/fr/reference_manual/operators/greater.png)
+![](/images/fr/reference_manual/operators/greater.png)
 
 Renvoie vrai (true) si la première valeur est plus grande que la seconde.
 
@@ -216,7 +216,7 @@ Renvoie vrai (true) si la première valeur est plus grande que la seconde.
 
 ### Description
 
-![](/fr/reference_manual/operators/bool_tf.png)  
+![](/images/fr/reference_manual/operators/bool_tf.png)  
  Renvoie **true** (vrai) ou **false** (faux) selon la position du sélecteur, ou l'**évaluation binaire** de l'expression utilisée en entrée.
 
 Vous verrez ce bloc à l'intérieur de nombreux autres blocs, où il sert à contrôler le flux des exécutions et des événements.
@@ -229,13 +229,13 @@ La première est une boucle FOREVER où la branche ELSE IF du bloc IF est défin
 
 Notez également l'expression à côté du IF. À l'origine, cette position contient le bloc vrai / faux. Il est remplacé par l'expression **num = 1**. L'**évaluation binaire** de cette expression est soit **true**, soit **false** selon le nombre généré. Cela montre que des expressions s'évaluant à vrai ou faux peuvent être utilisées à la place de ce bloc.
 
-![](/fr/reference_manual/operators/code_bool_tf1only.png)
+![](/images/fr/reference_manual/operators/code_bool_tf1only.png)
 
 Dans le second exemple, la boucle FOREVER est supprimée et la branche ELSE est définie sur TRUE — ce qui signifie : évaluer cette branche si la branche IF n'est pas vraie. Ainsi, si num n'est pas égal à 1 (c'est-à-dire qu'il vaut 2), cette branche s'exécutera et le deuxième message s'affichera.
 
 Comme le bloc aléatoire génère des 1 et des 2, le message correspondant s'affiche en fonction du nombre généré.
 
-| ![](/fr/reference_manual/operators/code_bool_tf1.png) | ![](/fr/reference_manual/operators/code_bool_tf2.png) |
+| ![](/images/fr/reference_manual/operators/code_bool_tf1.png) | ![](/images/fr/reference_manual/operators/code_bool_tf2.png) |
 | --- | --- |
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_bool_tf.ubp)
@@ -244,7 +244,7 @@ Comme le bloc aléatoire génère des 1 et des 2, le message correspondant s'aff
 
 ### Description
 
-![](/fr/reference_manual/operators/bool_not.png)  
+![](/images/fr/reference_manual/operators/bool_not.png)  
  Inverse la valeur logique associée à l'expression sur laquelle il opère.  
  Comme illustré, NOT renverra FALSE si le curseur est sur TRUE, et TRUE si le curseur est sur FALSE.
 
@@ -256,7 +256,7 @@ Une variable appelée string est définie sur « MicroBlocks is great », et une
  L'évaluation booléenne de l'expression est évidemment TRUE.  
  Lorsque le NON booléen est appliqué au résultat de l'expression, il est changé en son opposé : FALSE. Toutes les valeurs sont affichées.
 
-![](/fr/reference_manual/operators/code_bool_not.png)
+![](/images/fr/reference_manual/operators/code_bool_not.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_bool_not.ubp)
 
@@ -264,7 +264,7 @@ Une variable appelée string est définie sur « MicroBlocks is great », et une
 
 ### Description
 
-![](/fr/reference_manual/operators/bool_and.png)  
+![](/images/fr/reference_manual/operators/bool_and.png)  
  Renvoie vrai (true) uniquement si ses deux entrées sont vraies, et renvoie faux (false) sinon.  
  Il est à noter que, puisque les deux conditions doivent être vraies pour obtenir un résultat vrai, si une valeur fausse est détectée dans la première condition, il n'est pas nécessaire d'évaluer la seconde ; faux est renvoyé immédiatement.
 
@@ -274,7 +274,7 @@ Deux variables tuesday (mardi) et raining (il pleut) sont définies sur true.
  Ensuite, nous vérifions si nous avons besoin d'un parapluie en évaluant s'il est mardi et s'il pleut. Les deux conditions doivent être vraies pour que nous ayons besoin d'un parapluie.  
  Jouez avec les réglages et décidez par vous-même.
 
-![](/fr/reference_manual/operators/code_bool_and.png)
+![](/images/fr/reference_manual/operators/code_bool_and.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_bool_and.ubp)
 
@@ -282,7 +282,7 @@ Deux variables tuesday (mardi) et raining (il pleut) sont définies sur true.
 
 ### Description
 
-![](/fr/reference_manual/operators/bool_or.png)  
+![](/images/fr/reference_manual/operators/bool_or.png)  
  Renvoie vrai (true) si l'un ou l'autre des opérandes (ou les deux) est vrai, et renvoie faux (false) sinon.
 
 Similaire au ET booléen mais à l'opposé de celui-ci, ici une seule des deux conditions doit être vraie pour obtenir un résultat vrai. Ainsi, si la première condition est vraie, il n'est pas nécessaire de vérifier la seconde.
@@ -293,20 +293,20 @@ Dans cet exemple, nous générons aléatoirement deux nombres compris entre 1 et
 
 Le bloc OR est utilisé pour vérifier le résultat de la comparaison. Toutes les valeurs sont affichées.
 
-![](/fr/reference_manual/operators/code_bool_or.png)
+![](/images/fr/reference_manual/operators/code_bool_or.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_bool_or.ubp)
 
 ## toString
 
-![](/fr/reference_manual/operators/tostring.png)  
+![](/images/fr/reference_manual/operators/tostring.png)  
  Renvoie l'expression d'entrée convertie en chaîne de caractères (String).
 
 ## est de type {.tabset}
 
 ### Description
 
-![](/fr/reference_manual/operators/istype.png)  
+![](/images/fr/reference_manual/operators/istype.png)  
  Renvoie vrai (true) si l'expression d'entrée à gauche correspond au type de données sélectionné dans le menu à droite.
 
 Les types de données sont importants en programmation. Bien qu'un environnement comme MicroBlocks facilite la tâche des utilisateurs débutants en prenant en charge les conversions de types de données, il reste possible de se faire tromper visuellement lors de la comparaison de variables dont les valeurs se ressemblent. Voir l'exemple fourni.
@@ -332,7 +332,7 @@ Comme data1 est déjà un nombre, il n'y a aucun problème.
 
 Essayez maintenant la même chose après avoir placé n'importe quelle lettre dans le premier champ d'entrée du bloc join pour data2, et observez les résultats obtenus.
 
-![](/fr/reference_manual/operators/code_istype.png)
+![](/images/fr/reference_manual/operators/code_istype.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_istype.ubp)
 
@@ -340,7 +340,7 @@ Essayez maintenant la même chose après avoir placé n'importe quelle lettre da
 
 ### Description
 
-![](/fr/reference_manual/operators/convert.png)  
+![](/images/fr/reference_manual/operators/convert.png)  
  Renvoie l'expression d'entrée à gauche convertie vers le type de données sélectionné dans le menu à droite.
 
 Les types de données sont importants en programmation. Bien qu'un environnement comme MicroBlocks facilite la tâche des utilisateurs débutants en prenant en charge les conversions de types de données, il reste possible de se faire tromper visuellement lors de la comparaison de variables dont les valeurs se ressemblent. Ce bloc vous aidera à convertir entre tous les types d'objets pris en charge par MicroBlocks.
@@ -360,7 +360,7 @@ Les types de données sont importants en programmation. Bien qu'un environnement
 
 Modifiez la valeur entière dans l'exemple et observez les résultats obtenus.
 
-![](/fr/reference_manual/operators/code_convert.png)
+![](/images/fr/reference_manual/operators/code_convert.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_convert.ubp)
 
@@ -407,7 +407,7 @@ Additionnez toutes les valeurs décimales ayant un 1 binaire dans cette colonne 
 
 ### Description
 
-![](/fr/reference_manual/operators/ternaryif.png)  
+![](/images/fr/reference_manual/operators/ternaryif.png)  
  La condition exprimée en première position est évaluée. Si elle est VRAIE (TRUE), l'expression en deuxième position est renvoyée, ou si elle est FAUSSE (FALSE), l'expression en troisième position est renvoyée.
 
 Bien que fonctionnellement très similaire à la structure IF-THEN-ELSE, le fait que ce bloc soit un bloc rapporteur lui confère une utilité supplémentaire. La valeur renvoyée peut être placée directement en ligne dans d'autres opérations, sans la lourdeur d'une structure de blocs if-then-else.
@@ -425,13 +425,13 @@ Si nous utilisons une division par 2, alors si le résultat est 0, le nombre est
 
 Pour convertir le résultat de la division au format vrai/faux, nous utilisons l'opération de conversion avec l'option booléenne.
 
-![](/fr/reference_manual/operators/code_ternaryif.png)
+![](/images/fr/reference_manual/operators/code_ternaryif.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_ternaryif.ubp)
 
 Une deuxième version du même exemple utilise des fonctions personnalisées qui renvoient les résultats de l'évaluation sous la forme « Number is ODD » ou « Number is EVEN ». Ces noms de fonctions sont utilisés comme valeurs des deuxième et troisième emplacements.
 
-![](/fr/reference_manual/operators/code_ternaryif-func.png)
+![](/images/fr/reference_manual/operators/code_ternaryif-func.png)
 
 [Télécharger la version avec fonction](https://wiki.microblocks.fun/reference_manual/examples/code_ternaryif-func.ubp)
 
@@ -439,7 +439,7 @@ Une deuxième version du même exemple utilise des fonctions personnalisées qui
 
 ### Description
 
-![](/fr/reference_manual/operators/rescale.png)  
+![](/images/fr/reference_manual/operators/rescale.png)  
  Il prend une valeur exprimée dans le premier emplacement d'entrée et la met à l'échelle de la plage « from » (de) vers la plage « to » (à). La valeur du premier emplacement d'entrée doit se situer dans la plage « from ».
 
 C'est une fonction très utile qui est souvent employée pour ajuster les valeurs PWM renvoyées par les broches analogiques.
@@ -450,7 +450,7 @@ Nous avons un potentiomètre connecté à la broche 1 du microcontrôleur. La ma
 
 Nous lisons la valeur de la broche analogique 1 et la stockons dans une variable appelée pinValue. Nous utilisons ensuite cette variable comme entrée pour le premier paramètre du bloc rescale. La plage « from » du bloc rescale est définie sur la plage du potentiomètre 0-1023. La plage « to » du bloc rescale est ajustée à notre plage souhaitée de 0-5.
 
-![](/fr/reference_manual/operators/code_rescale.png)
+![](/images/fr/reference_manual/operators/code_rescale.png)
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_rescale.ubp)
 
@@ -458,34 +458,34 @@ Nous lisons la valeur de la broche analogique 1 et la stockons dans une variable
 
 ### Description
 
-![](/fr/reference_manual/operators/sqrt.png)  
+![](/images/fr/reference_manual/operators/sqrt.png)  
  Renvoie la valeur de la racine carrée du nombre en entrée.
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_sqr.png)
+![](/images/fr/reference_manual/operators/code_sqr.png)
 
 ## arctan
 
-![](/fr/reference_manual/operators/arctan.png)  
+![](/images/fr/reference_manual/operators/arctan.png)  
  La formule de base de l'arctangente est donnée par **arctan (Perpendiculaire/Base) = a**, où **a** est l'angle entre l'hypoténuse et la base d'un triangle rectangle. Nous utilisons cette formule de l'arctan pour trouver la valeur de l'angle a en degrés ou en radians.
 
-![](/fr/reference_manual/operators/arctan_descr.png)
+![](/images/fr/reference_manual/operators/arctan_descr.png)
 
-![](/fr/reference_manual/operators/code_arctan.png)
+![](/images/fr/reference_manual/operators/code_arctan.png)
 
 Étant donné que MicroBlocks fonctionne avec des calculs sur les entiers, le résultat est fourni multiplié par 100. Pour obtenir la valeur réelle de l'angle, divisez par 100.
 
-![](/fr/reference_manual/operators/code_arctan2.png)
+![](/images/fr/reference_manual/operators/code_arctan2.png)
 
 Si vous souhaitez conserver la partie fractionnaire de l'angle, vous pouvez utiliser la fonction mod.  
- ![](/fr/reference_manual/operators/code_arctan3.png)
+ ![](/images/fr/reference_manual/operators/code_arctan3.png)
 
 ## hex {.tabset}
 
 ### Description
 
-![](/fr/reference_manual/operators/hex.png)  
+![](/images/fr/reference_manual/operators/hex.png)  
  Convertit une chaîne hexadécimale en un nombre décimal.
 
 Pour une introduction rapide, les nombres hexadécimaux se composent de 0 - 9 et A, B, C, D, E, F.  
@@ -511,7 +511,7 @@ La conversion hexadécimal vers décimal est une opération très courante. Chaq
 
 ### Exemple
 
-| ![](/fr/reference_manual/operators/hex_cfdicon.png) |  | ![](/fr/reference_manual/operators/hex_cfd.png) |
+| ![](/images/fr/reference_manual/operators/hex_cfdicon.png) |  | ![](/images/fr/reference_manual/operators/hex_cfd.png) |
 | --- | --- | --- |
 
 L'extension « Color For Developer's » du navigateur Chrome permet de choisir une couleur parmi une suite de palettes de couleurs utilisées sur le web. La couleur est affichée au format RGB sous forme de trois nombres hexadécimaux.
@@ -520,7 +520,7 @@ Si nous voulons définir la couleur de la LED RVB de la carte CLUE à l'aide des
 
 Le programme d'exemple accepte trois nombres hexadécimaux et affiche leurs équivalents décimaux. Il définit ensuite les valeurs RGB du NeoPixel en conséquence.
 
-| ![](/fr/reference_manual/operators/code_hex.png) |  | ![](/fr/reference_manual/common/adafruit-clue_350.png) |
+| ![](/images/fr/reference_manual/operators/code_hex.png) |  | ![](/images/fr/reference_manual/common/adafruit-clue_350.png) |
 | --- | --- | --- |
 
 [Télécharger l'exemple](https://wiki.microblocks.fun/reference_manual/examples/code_hex.ubp)
@@ -529,23 +529,23 @@ Le programme d'exemple accepte trois nombres hexadécimaux et affiche leurs équ
 
 ### Description
 
-![](/fr/reference_manual/operators/binary.png)  
+![](/images/fr/reference_manual/operators/binary.png)  
  Convertit une chaîne binaire en un nombre décimal. Le nombre maximal de bits est de 31. Les nombres dont le bit 31 (le bit de poids fort) est à 1 sont des nombres négatifs.
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_binary.png)
+![](/images/fr/reference_manual/operators/code_binary.png)
 
 ## et bit a bit {.tabset}
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-and.png)  
+![](/images/fr/reference_manual/operators/bitwise-and.png)  
  L'opérateur AND (ET) compare deux bits et génère un résultat de 1 si les deux bits valent 1 ; sinon, il renvoie 0.
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_and.png)
+![](/images/fr/reference_manual/operators/code_and.png)
 
 **Explication :**
 
@@ -565,12 +565,12 @@ Le programme d'exemple accepte trois nombres hexadécimaux et affiche leurs équ
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-or.png)  
+![](/images/fr/reference_manual/operators/bitwise-or.png)  
  L'opérateur OR (OU) compare deux bits et renvoie 1 si l'un ou l'autre des bits (ou les deux) vaut 1, et donne 0 si les deux bits valent 0.
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_or.png)
+![](/images/fr/reference_manual/operators/code_or.png)
 
 **Explication :**
 
@@ -589,14 +589,14 @@ Le programme d'exemple accepte trois nombres hexadécimaux et affiche leurs équ
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-xor.png)  
+![](/images/fr/reference_manual/operators/bitwise-xor.png)  
  L'opérateur EXCLUSIVE-OR (OU exclusif) compare deux bits et génère un résultat de 1 si les bits sont complémentaires (le bit est à 1 dans un opérande mais pas dans les deux) ; sinon, il renvoie 0.
 
 Une autre façon de voir l'opération XOR est qu'elle inverse les positions de bits où le second opérande a un 1. Toutes les autres restent identiques.
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_xor.png)
+![](/images/fr/reference_manual/operators/code_xor.png)
 
 **Explication :**
 
@@ -617,7 +617,7 @@ Une autre façon de voir l'opération XOR est qu'elle inverse les positions de b
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-not.png)  
+![](/images/fr/reference_manual/operators/bitwise-not.png)  
  L'opérateur NOT (ou COMPLÉMENT) sert à inverser (BIT FLIP) tous les bits de l'opérande.  
  Lorsque le bit de poids le plus élevé d'un nombre devient 1, ce nombre est considéré comme un nombre négatif.
 
@@ -630,7 +630,7 @@ Lorsque le bit de signe est 0, le nombre est positif ; et lorsqu'il est 1, le no
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_not.png)
+![](/images/fr/reference_manual/operators/code_not.png)
 
 **Explication :**
 
@@ -644,7 +644,7 @@ Le décimal **3** ( Binaire : **0011** ) devient le décimal **-4** ( Binaire : 
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-lshift.png)  
+![](/images/fr/reference_manual/operators/bitwise-lshift.png)  
  La valeur de l'opérande de gauche est décalée vers la gauche du nombre de bits spécifié par l'opérande de droite.
 
 Les bits sont déplacés vers la gauche, le bit le plus à gauche est écarté et le bit le plus à droite reçoit la valeur 0.  
@@ -656,7 +656,7 @@ Les bits sont déplacés vers la gauche, le bit le plus à gauche est écarté e
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_lshift.png)
+![](/images/fr/reference_manual/operators/code_lshift.png)
 
 Le nombre décimal 7 est décalé vers la gauche d'une position de bit.  
  Les positions de bits du résultat sont : positions 3, 2 et 1 ; avec les valeurs correspondantes de 8, 4, 2.  
@@ -674,7 +674,7 @@ Le nombre décimal 7 est décalé vers la gauche d'une position de bit.
 
 ### Description
 
-![](/fr/reference_manual/operators/bitwise-rshift.png)  
+![](/images/fr/reference_manual/operators/bitwise-rshift.png)  
  La valeur de l'opérande de gauche est décalée vers la droite du nombre de bits spécifié par l'opérande de droite.
 
 Les bits sont déplacés vers la droite, le bit le plus à droite est écarté et le bit le plus à gauche reçoit une copie du bit de signe. C'est ce qu'on appelle un **décalage arithmétique**.  
@@ -686,7 +686,7 @@ Les bits sont déplacés vers la droite, le bit le plus à droite est écarté e
 
 ### Exemple
 
-![](/fr/reference_manual/operators/code_rshift.png)
+![](/images/fr/reference_manual/operators/code_rshift.png)
 
 Le nombre décimal 54 est décalé vers la droite d'une position de bit.  
  Les positions de bits du résultat sont : positions 4, 3, 1 et 0 ; avec les valeurs correspondantes de 16, 8, 2 et 1.  

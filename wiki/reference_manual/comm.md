@@ -9,7 +9,7 @@ dateCreated: 2020-12-17T18:57:21.341Z
 ---
 # Comm {.tabset}
 
-| ![](/fr/reference_manual/menus/menu_comm_70p.png) | [![](/fr/reference_manual/comm/i2cgetreg_50p.png)](/fr/reference_manual/comm#i2c-get-register) [![](/fr/reference_manual/comm/i2csetreg_50p.png)](/fr/reference_manual/comm#i2c-set-register) [![](/fr/reference_manual/comm/i2cread_50p.png)](/fr/reference_manual/comm#i2c-read-list)<br>[![](/fr/reference_manual/comm/i2cwrite_50p.png)](/fr/reference_manual/comm#i2c-write-list) [![](/fr/reference_manual/comm/spisend_50p.png)](/fr/reference_manual/comm#spi-receive) [![](/fr/reference_manual/comm/spirecv_50p.png)](/fr/reference_manual/comm#spi-receive)<br>[![](/fr/reference_manual/comm/serialopen_50p.png)](/fr/reference_manual/comm#serial-open) [![](/fr/reference_manual/comm/serialclose_50p.png)](/fr/reference_manual/comm#serial-close) [![](/fr/reference_manual/comm/serialread_50p.png)](/fr/reference_manual/comm#serial-read) [![](/fr/reference_manual/comm/serialwrite_50p.png)](/fr/reference_manual/comm#serial-write)<br>[![](/fr/reference_manual/comm/serialwritereporter_50p.png)](/fr/reference_manual/comm#serial-write) [![](/fr/reference_manual/comm/softserialwrite_50p.png)](/fr/reference_manual/comm#soft-serial-write-at)<br>[![](/fr/reference_manual/comm/duelinkreceive_50p.png)](/fr/reference_manual/comm#duelink-receive) [![](/fr/reference_manual/comm/duelinksend_50p.png)](/fr/reference_manual/comm#duelink-send) |
+| ![](/images/fr/reference_manual/menus/menu_comm_70p.png) | [![](/images/fr/reference_manual/comm/i2cgetreg_50p.png)](/fr/reference_manual/comm#i2c-get-register) [![](/images/fr/reference_manual/comm/i2csetreg_50p.png)](/fr/reference_manual/comm#i2c-set-register) [![](/images/fr/reference_manual/comm/i2cread_50p.png)](/fr/reference_manual/comm#i2c-read-list)<br>[![](/images/fr/reference_manual/comm/i2cwrite_50p.png)](/fr/reference_manual/comm#i2c-write-list) [![](/images/fr/reference_manual/comm/spisend_50p.png)](/fr/reference_manual/comm#spi-receive) [![](/images/fr/reference_manual/comm/spirecv_50p.png)](/fr/reference_manual/comm#spi-receive)<br>[![](/images/fr/reference_manual/comm/serialopen_50p.png)](/fr/reference_manual/comm#serial-open) [![](/images/fr/reference_manual/comm/serialclose_50p.png)](/fr/reference_manual/comm#serial-close) [![](/images/fr/reference_manual/comm/serialread_50p.png)](/fr/reference_manual/comm#serial-read) [![](/images/fr/reference_manual/comm/serialwrite_50p.png)](/fr/reference_manual/comm#serial-write)<br>[![](/images/fr/reference_manual/comm/serialwritereporter_50p.png)](/fr/reference_manual/comm#serial-write) [![](/images/fr/reference_manual/comm/softserialwrite_50p.png)](/fr/reference_manual/comm#soft-serial-write-at)<br>[![](/images/fr/reference_manual/comm/duelinkreceive_50p.png)](/fr/reference_manual/comm#duelink-receive) [![](/images/fr/reference_manual/comm/duelinksend_50p.png)](/fr/reference_manual/comm#duelink-send) |
 | --- | --- |
 
 ## Avancé
@@ -38,7 +38,7 @@ Pour utiliser ces blocs, vous devrez étudier la fiche technique (datasheet) du 
 
 ## i2c get register
 
-![](/fr/reference_manual/comm/i2cgetreg.png)
+![](/images/fr/reference_manual/comm/i2cgetreg.png)
 
 Renvoie la valeur du registre donné (0-255) du périphérique I2C donné (0-127). Consultez la fiche technique du périphérique I2C pour connaître l'adresse du périphérique et l'affectation des registres.
 
@@ -46,13 +46,13 @@ En cas de succès, ce bloc renvoie une valeur positive sur 8 bits (0-255). Une v
 
 ## i2c set register
 
-![](/fr/reference_manual/comm/i2csetreg.png)
+![](/images/fr/reference_manual/comm/i2csetreg.png)
 
 Écrit un octet de 8 bits (0-255) dans le périphérique I2C et le registre donnés.
 
 ## i2c read list
 
-![](/fr/reference_manual/comm/i2cread.png)
+![](/images/fr/reference_manual/comm/i2cread.png)
 
 Reçoit plusieurs octets du périphérique I2C donné. L'appelant fournit une liste ou un tableau d'octets dont la longueur correspond au nombre d'octets à lire. En cas de succès, cette opération remplace les éléments de cette liste ou de ce tableau d'octets par les octets lus depuis le périphérique.
 
@@ -62,7 +62,7 @@ Les opérations de lecture I2C doivent spécifier une adresse de registre du pé
 
 ## i2c write list
 
-![](/fr/reference_manual/comm/i2cwrite.png)
+![](/images/fr/reference_manual/comm/i2cwrite.png)
 
 Envoie plusieurs octets au périphérique I2C spécifié. La liste doit contenir des entiers compris entre 0 et 255.
 
@@ -74,7 +74,7 @@ Comme pour l'opération de lecture I2C, l'opération d'écriture doit également
 
 ## spi send
 
-![](/fr/reference_manual/comm/spisend.png)
+![](/images/fr/reference_manual/comm/spisend.png)
 
 Envoie un octet (0-255) au périphérique SPI.
 
@@ -82,7 +82,7 @@ Le matériel SPI transmet et reçoit des données simultanément. À chaque impu
 
 ## spi receive
 
-![](/fr/reference_manual/comm/spirecv.png)
+![](/images/fr/reference_manual/comm/spirecv.png)
 
 Lit un octet depuis le périphérique SPI tout en envoyant un octet nul (zéro) et renvoie l'octet reçu.
 
@@ -90,7 +90,7 @@ Lit un octet depuis le périphérique SPI tout en envoyant un octet nul (zéro) 
 
 ### Description
 
-![](/fr/reference_manual/comm/serialopen.png)
+![](/images/fr/reference_manual/comm/serialopen.png)
 
 Ouvre le port série au débit en bauds (baud rate) spécifié. Cela est nécessaire avant de commencer à utiliser la communication par port série.
 
@@ -101,7 +101,7 @@ Selon le microcontrôleur utilisé, les ports série se trouvent sur différente
 
 ### Exemple
 
-| Votre navigateur ne peut pas lire le fichier vidéo fourni. Vidéo TinkerCad | ![](/fr/reference_manual/comm/codeserialtest.png) |
+| Votre navigateur ne peut pas lire le fichier vidéo fourni. Vidéo TinkerCad | ![](/images/fr/reference_manual/comm/codeserialtest.png) |
 | --- | --- |
 
 Cet exemple vous permet de découvrir l'ensemble de blocs du port série de la manière la plus simple possible. Le programme d'exemple utilise tous les blocs du port série.
@@ -120,17 +120,17 @@ Lorsque vous avez terminé, vous pouvez appuyer sur le bouton B pour fermer le p
 
 ## serial close
 
-![](/fr/reference_manual/comm/serialclose.png)
+![](/images/fr/reference_manual/comm/serialclose.png)
 
 Ferme et met fin aux communications sur le port série.
 
 ## serial read
 
-![](/fr/reference_manual/comm/serialread.png)
+![](/images/fr/reference_manual/comm/serialread.png)
 
 Renvoie un tableau d'octets contenant les données lues depuis le port série. Dans les cas où ces octets représentent des valeurs Unicode de caractères, ils doivent être convertis en lettres réelles à l'aide du bloc **string from unicode**. Une autre façon de convertir le tampon série en chaîne de caractères consiste à utiliser le bloc **join**, où le premier emplacement est vide et le second contient la variable du tampon série.
 
-![](/fr/reference_manual/comm/bytearrayvalue.png)
+![](/images/fr/reference_manual/comm/bytearrayvalue.png)
 
 Voici un exemple de lecture de la chaîne « HELLO » extraite du programme d'exemple ci-dessus. Ce que vous voyez correspond aux codes de caractères décimaux des lettres :  
 H : 72  
@@ -139,18 +139,18 @@ L : 76
 L : 76  
 O : 79
 
-![](/fr/reference_manual/comm/serialreadbytearray.png)
+![](/images/fr/reference_manual/comm/serialreadbytearray.png)
 
 En supposant que le tampon série lu contienne le mot HELLO (72,69,76,76,79), nous pouvons convertir le tampon en chaîne de caractères via le bloc join :
 
-![](/fr/reference_manual/comm/serialreadjoinhello.png)
+![](/images/fr/reference_manual/comm/serialreadjoinhello.png)
 
 > Les tableaux d'octets contiennent des valeurs d'octets comprises entre 0 et 255.
 {.is-info}
 
 ## serial write
 
-![](/fr/reference_manual/comm/serialwrite.png)
+![](/images/fr/reference_manual/comm/serialwrite.png)
 
 Écrit un octet, une chaîne de caractères ou un tableau d'octets sur le port série. Les données à écrire doivent faire 128 octets ou moins. Des quantités de données plus importantes peuvent être écrites avec le bloc rapporteur **serial write**.
 
@@ -158,19 +158,19 @@ Si vous souhaitez écrire un tableau d'octets sur le port série, vous pouvez fa
 
 Voici une image de ce que produit ce bloc :
 
-![](/fr/reference_manual/comm/asbytearrayresult.png)
+![](/images/fr/reference_manual/comm/asbytearrayresult.png)
 
 ## serial write starting at
 
-![](/fr/reference_manual/comm/serialwritereporter.png)
+![](/images/fr/reference_manual/comm/serialwritereporter.png)
 
 Écrit un tableau d'octets sur le port série à partir du décalage d'octet donné et renvoie le nombre d'octets écrits. Grâce à ce bloc, une boucle MicroBlocks peut écrire efficacement un long tableau d'octets sur le port série.
 
-![](/fr/reference_manual/comm/serial_write_loop.png)
+![](/images/fr/reference_manual/comm/serial_write_loop.png)
 
 ## soft serial write
 
-![](/fr/reference_manual/comm/softserialwrite.png)
+![](/images/fr/reference_manual/comm/softserialwrite.png)
 
 Écrit un octet sur le port série logiciel désigné. Utilisé avec les appareils qui ne disposent pas d'une puce UART dédiée, par exemple : micro:bit v1.
 
@@ -181,12 +181,12 @@ Notez que la broche utilisée pour ce bloc doit être connectée à la broche RE
 
 ## duelink receive
 
-![](/fr/reference_manual/comm/duelinkreceive.png)
+![](/images/fr/reference_manual/comm/duelinkreceive.png)
 
 Renvoie un tableau d'octets contenant les données lues depuis le périphérique DUELink.
 
 ## duelink send
 
-![](/fr/reference_manual/comm/duelinksend.png)
+![](/images/fr/reference_manual/comm/duelinksend.png)
 
 Écrit un tableau d'octets vers le périphérique DUELink à partir du décalage d'octet donné et renvoie le nombre d'octets écrits. Grâce à ce bloc, une boucle MicroBlocks peut écrire efficacement un long tableau d'octets vers le périphérique.

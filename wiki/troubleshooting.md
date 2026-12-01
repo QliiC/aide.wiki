@@ -92,7 +92,7 @@ Cette erreur se produit lorsque la pile d'appels de fonction devient trop profon
 
 Une cause possible de cette erreur est l'utilisation du bloc **list** avec un grand nombre d'arguments :
 
-![bigliststackerror.png](/fr/troubleshooting/bigliststackerror.png)
+![bigliststackerror.png](/images/fr/troubleshooting/bigliststackerror.png)
 
 Ceci est un exemple extrême, mais même un bloc **list** contenant dix ou vingt éléments peut contribuer à cette erreur lorsqu'il est combiné avec d'autres utilisations de la pile.
 
@@ -100,18 +100,18 @@ Il est parfois préférable de construire une grande liste en ajoutant les élé
 
 Une autre cause possible de l'erreur est une récursion profonde (ou infinie). Une récursion accidentelle peut se produire lorsqu'une fonction contient un appel direct ou indirect à elle-même :
 
-![infiniterecursionstackerror.png](/fr/troubleshooting/infiniterecursionstackerror.png)
+![infiniterecursionstackerror.png](/images/fr/troubleshooting/infiniterecursionstackerror.png)
 
 Une récursion intentionnelle avec une profondeur limitée est possible dans MicroBlocks. Par exemple, ceci fonctionne :
 
-![factorialsuccess.png](/fr/troubleshooting/factorialsuccess.png)
+![factorialsuccess.png](/images/fr/troubleshooting/factorialsuccess.png)
 
 mais pas ceci :
 
-![factorialstackoverflow.png](/fr/troubleshooting/factorialstackoverflow.png)
+![factorialstackoverflow.png](/images/fr/troubleshooting/factorialstackoverflow.png)
 
 Une autre cause possible de l'erreur **Insufficient stack space** est une séquence d'appels profondément imbriquée. Ce problème peut généralement être résolu en restructurant le programme. Un outil utile que les utilisateurs avancés peuvent utiliser pour comprendre la structure de leurs appels de fonction est la commande **show call tree** sur le bloc **define** d'une fonction :
 
-![showcalltree.png](/fr/troubleshooting/showcalltree.png)
+![showcalltree.png](/images/fr/troubleshooting/showcalltree.png)
 
 Pour éviter de manquer d'espace sur la pile, il faut éviter les appels profondément imbriqués, c'est-à-dire les appels qui sont fortement indentés dans le rapport de l'arbre d'appels. Dans l'exemple, l'appel à **measureLoopOverhead** a une profondeur de quatre niveaux. Il utilise 7 + 10 + 7 + 7 = 31 mots d'espace sur la pile. La taille maximale de la pile est d'un peu plus de 50 mots, donc ce programme ne dépassera pas l'espace de la pile.

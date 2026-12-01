@@ -11,7 +11,7 @@ dateCreated: 2021-01-11T07:44:04.325Z
 
 L'image ci-dessous présente les principales zones de l'éditeur MicroBlocks.
 
-![](/fr/ide_user_guide/menu_layout.png)
+![](/images/fr/ide_user_guide/menu_layout.png)
 
 L'IDE est organisé en six zones principales :
 
@@ -40,9 +40,9 @@ Lorsque vous effectuez des sélections dans la zone des catégories de blocs, le
 
 Si vous devez supprimer des blocs de la zone de scripts, il vous suffit de les faire glisser dans cette zone. Une icône de corbeille est visible en bas de cette zone pour indiquer cette possibilité.
 
-![](/fr/ide_user_guide/icon_trashcan.png)
+![](/images/fr/ide_user_guide/icon_trashcan.png)
 
-![](/fr/ide_user_guide/icon_trashcan_onpalette.png)
+![](/images/fr/ide_user_guide/icon_trashcan_onpalette.png)
 
 Si une **définition de bloc personnalisé dans la zone de scripts est déplacée vers cette zone**, elle ne sera pas supprimée, mais simplement masquée.
 
@@ -66,33 +66,33 @@ La sélection du **mode avancé** dans le menu MicroBlocks (engrenage) fait appa
 
 L'image ci-dessous affiche les menus du **mode normal** et du **mode avancé** pour ces trois icônes réunies.
 
-![](/fr/ide_user_guide/menus_composite.png)
+![](/images/fr/ide_user_guide/menus_composite.png)
 
 ## Description des menus
 
 Les sections ci-dessous décrivent en détail le contenu et les fonctionnalités des menus.  
  Les trois premières icônes présentent des menus déroulants lorsque vous cliquez dessus.
 
-![](/fr/ide_user_guide/menu_iconbar_first3.png)
+![](/images/fr/ide_user_guide/menu_iconbar_first3.png)
 
 ## Langue  
- ![](/fr/ide_user_guide/icon_lang.png)
+ ![](/images/fr/ide_user_guide/icon_lang.png)
 
-| ![](/fr/ide_user_guide/menu_lang_zoom.png) | Cet élément de menu vous permet de sélectionner l'une des nombreuses<br>langues dans lesquelles l'éditeur MicroBlocks est traduit. Une fois définie,<br>tous les menus, messages et blocs de code<br>seront présentés dans cette langue. |
+| ![](/images/fr/ide_user_guide/menu_lang_zoom.png) | Cet élément de menu vous permet de sélectionner l'une des nombreuses<br>langues dans lesquelles l'éditeur MicroBlocks est traduit. Une fois définie,<br>tous les menus, messages et blocs de code<br>seront présentés dans cette langue. |
 | --- | --- |
 
 ## MicroBlocks ("engrenage")  
- ![](/fr/ide_user_guide/icon_opts.png)
+ ![](/images/fr/ide_user_guide/icon_opts.png)
 
 En mode normal, ce menu contrôle les éléments suivants :
 
-![](/fr/ide_user_guide/menu_opts_zoom.png)
+![](/images/fr/ide_user_guide/menu_opts_zoom.png)
 
 ### **à propos...**
 
 Affiche des informations sur l'éditeur MicroBlocks et les versions du micrologiciel (Firmware) de la machine virtuelle pour le microcontrôleur.
 
-![](/fr/ide_user_guide/menu_opts_about.png)
+![](/images/fr/ide_user_guide/menu_opts_about.png)
 
 ### mettre à jour le micrologiciel sur la carte
 
@@ -100,7 +100,7 @@ Cet élément vous permet de charger la dernière version du micrologiciel (Firm
 
 Selon les conditions, un menu de sélection de carte peut vous être présenté pour que vous puissiez choisir.
 
-![](/fr/ide_user_guide/menu_opts_boardtypes.png)
+![](/images/fr/ide_user_guide/menu_opts_boardtypes.png)
 
 Après la sélection, différents messages vous invitant à effectuer d'autres actions s'afficheront.
 
@@ -108,11 +108,11 @@ MicroBlocks prend en charge de nombreuses cartes à microcontrôleur. Consultez 
 
 Voici quelques exemples d'invites pour la carte Adafruit CLUE :
 
-![](/fr/ide_user_guide/menu_opts_updfw.png)
+![](/images/fr/ide_user_guide/menu_opts_updfw.png)
 
-![](/fr/ide_user_guide/menu_opts_updfw2.png)
+![](/images/fr/ide_user_guide/menu_opts_updfw2.png)
 
-![](/fr/ide_user_guide/menu_opts_updfw3.png)
+![](/images/fr/ide_user_guide/menu_opts_updfw3.png)
 
 Pendant la mise à jour du micrologiciel, l'icône USB verte s'éteint. Une fois la mise à jour terminée, la connexion entre la carte et le port USB doit être rétablie. Voir la section USB.
 
@@ -123,7 +123,7 @@ Pendant la mise à jour du micrologiciel, l'icône USB verte s'éteint. Une fois
 
 Vous permet de sélectionner un thème clair ou sombre pour l'interface de l'IDE. Un exemple des deux est fourni ci-dessous.
 
-![](/fr/ide_user_guide/menu_opts_light.png) ![](/fr/ide_user_guide/menu_opts_dark.png)
+![](/images/fr/ide_user_guide/menu_opts_light.png) ![](/images/fr/ide_user_guide/menu_opts_dark.png)
 
 ### mode avancé
 
@@ -132,15 +132,15 @@ Lorsqu'il est sélectionné, les options avancées des menus ainsi que les blocs
 Si le mode avancé est activé, l'élément de menu affiche une coche à côté de son nom.
 
 ## MicroBlocks ("engrenage") Avancé  
- ![](/fr/ide_user_guide/icon_opts.png)
+ ![](/images/fr/ide_user_guide/icon_opts.png)
 
 En mode avancé, ce menu contrôle les éléments suivants :
 
-![](/fr/ide_user_guide/menu_optsadv_zoom.png)
+![](/images/fr/ide_user_guide/menu_optsadv_zoom.png)
 
 ### afficher la taille du programme sur la carte
 
-![](/fr/ide_user_guide/programsizeonboard.jpg)
+![](/images/fr/ide_user_guide/programsizeonboard.jpg)
 
 Affiche la quantité de mémoire que le programme occupe lorsqu'il est chargé sur la carte.  
  La carte doit être connectée à l'IDE et un programme doit être chargé dans l'IDE pour que cette option apparaisse dans les options du menu avancé.
@@ -161,7 +161,7 @@ L'un des avantages de l'éditeur MicroBlocks est qu'il essaie toujours de vous s
 
 Voici, à titre d'exemple, deux bibliothèques chargées pour la carte micro:bit :
 
-![](/fr/ide_user_guide/menu_opts_libautoload.png)
+![](/images/fr/ide_user_guide/menu_opts_libautoload.png)
 
 Lorsqu'elle n'est pas sélectionnée, cette option désactive cette fonctionnalité ; il vous revient alors de charger les bibliothèques requises.
 
@@ -169,7 +169,7 @@ Lorsqu'elle n'est pas sélectionnée, cette option désactive cette fonctionnali
 
 Cette option de menu affiche la page de téléchargement du micrologiciel VM sur le site web microblocks.fun.
 
-![](/fr/ide_user_guide/openvmfolder.jpg)
+![](/images/fr/ide_user_guide/openvmfolder.jpg)
 
 MicroBlocks prend en charge de nombreux appareils, mais beaucoup ne figurent pas encore dans la liste interne des appareils. N'importe lequel des fichiers de micrologiciel VM répertoriés ici peut être récupéré et téléchargé sur votre PC. De là, il peut être transféré sur la carte connectée par glisser-déposer, mettant ainsi à jour le micrologiciel de cet appareil.
 
@@ -177,7 +177,7 @@ MicroBlocks prend en charge de nombreux appareils, mais beaucoup ne figurent pas
 
 MicroBlocks prend en charge de nombreux appareils ESP, mais beaucoup ne figurent pas encore dans la liste des appareils pris en charge. Chaque fois que quelqu'un crée une VM personnalisée pour l'un d'entre eux et la stocke quelque part sur Internet, cette fonctionnalité peut être utilisée pour la récupérer et la charger sur l'appareil connecté.
 
-![](/fr/ide_user_guide/menu_opts_updfwurl.png)
+![](/images/fr/ide_user_guide/menu_opts_updfwurl.png)
 
 Une fois l'URL saisie et OK cliqué, le micrologiciel sera téléchargé et installé sur l'appareil.
 
@@ -187,7 +187,7 @@ Une fois la mise à jour terminée, il peut vous être demandé de rétablir la 
 
 Le site web de MicroBlocks propose plusieurs VM précompilées pour divers microcontrôleurs. Celles-ci peuvent être téléchargées et installées à l'aide de cette option.
 
-![](/fr/ide_user_guide/menu_opts_updfwmbsite.png) ![](/fr/ide_user_guide/espfwfromwebsite.jpg)
+![](/images/fr/ide_user_guide/menu_opts_updfwmbsite.png) ![](/images/fr/ide_user_guide/espfwfromwebsite.jpg)
 
 Un menu de sélection de VM pour les cartes ESP s'affiche. Une fois la sélection effectuée, la mise à jour du micrologiciel commence. Un affichage graphique informe de la progression.
 
@@ -199,7 +199,7 @@ Cette commande fonctionne uniquement sur les cartes équipées de puces ESP8266 
 
 Un menu de sélection de cartes ESP s'affiche. Une fois la sélection effectuée, la mise à jour du micrologiciel commence. Un affichage graphique informe de la progression.
 
-![](/fr/ide_user_guide/menu_opts_esp32types.png) ![](/fr/ide_user_guide/espfwfromwebsite.jpg)
+![](/images/fr/ide_user_guide/menu_opts_esp32types.png) ![](/images/fr/ide_user_guide/espfwfromwebsite.jpg)
 
 Une fois la mise à jour terminée, il peut vous être demandé de rétablir la connectivité USB. Voir la section USB.
 
@@ -213,13 +213,13 @@ Les cartes dotées de capacités de communication BLE peuvent utiliser la connex
 {.is-warning}
 
 ## Fichier  
-![](/fr/ide_user_guide/icon_file.png)
+![](/images/fr/ide_user_guide/icon_file.png)
 
 Le menu Fichier vous permet de gérer l'enregistrement et le chargement de projets de différentes manières.
 
 Bien que la méthode standard consiste à écrire un script puis à l'enregistrer sur le PC, MicroBlocks prend également en charge la récupération de scripts précédemment chargés depuis les cartes connectées, ainsi que l'enregistrement et le chargement de scripts vers/depuis des URL.
 
-![](/fr/ide_user_guide/menu_file.png)
+![](/images/fr/ide_user_guide/menu_file.png)
 
 ### Enregistrer
 
@@ -233,11 +233,11 @@ L'opération d'enregistrement ne peut pas être utilisée pour modifier le nom d
 
 Utilisé pour commencer à écrire un nouveau programme. S'il y a un programme chargé dans la zone de travail, un message s'affichera pour vous demander de confirmer l'effacement du projet actif.
 
-![](/fr/ide_user_guide/menu_file_new_discard.png)
+![](/images/fr/ide_user_guide/menu_file_new_discard.png)
 
 Après confirmation positive, une nouvelle zone de scripts vierge démarre comme indiqué ci-dessous :
 
-![](/fr/ide_user_guide/menu_file_new.png)
+![](/images/fr/ide_user_guide/menu_file_new.png)
 
 La zone de scripts est vidée des blocs de script précédents. Toutes les bibliothèques ajoutées par l'utilisateur sont supprimées. Selon le type de carte et le réglage de l'option **charger automatiquement les bibliothèques de la carte**, certaines bibliothèques peuvent être chargées.
 
@@ -249,7 +249,7 @@ S'il y a déjà un projet actif dans la zone de scripts, un message de confirmat
 
 Une boîte de dialogue d'ouverture de fichier s'affiche :
 
-![](/fr/ide_user_guide/menu_file_open.png)
+![](/images/fr/ide_user_guide/menu_file_open.png)
 
 Le premier affichage est axé sur la catégorie **Exemples**, où de nombreux projets MicroBlocks pour différents microcontrôleurs et options matérielles sont présentés.
 
@@ -265,13 +265,13 @@ S'il y a un projet actif dans la zone de scripts, un message de confirmation s'a
 
 En supposant que les conditions ci-dessus soient remplies, un message vous invitant à connecter l'appareil s'affiche :
 
-![](/fr/ide_user_guide/menu_file_openboard.png)
+![](/images/fr/ide_user_guide/menu_file_openboard.png)
 
 Lorsque la connexion est établie, MicroBlocks lira et chargera le projet depuis la carte connectée.
 
 Voici un message d'affichage de progression d'une carte micro:bit, lisant un projet depuis la carte :
 
-![](/fr/ide_user_guide/readingprojfromboard.jpg)
+![](/images/fr/ide_user_guide/readingprojfromboard.jpg)
 
 Si le projet est volumineux, vous verrez peut-être également un message indiquant le chargement du projet.
 
@@ -309,7 +309,7 @@ En plus de la commande Fichier Ouvrir décrite ci-dessus, il existe plusieurs au
 - **En tant que fichier image au format PNG, intégrant le programme ou le script :**  
  Les fichiers PNG prennent en charge une option d'en-tête intégré, dans lequel le corps d'un programme ou d'un script individuel peut être placé. Cela se fait en sélectionnant les options du menu contextuel (clic droit) **enregistrer une image du script** ou **enregistrer une image de tous les scripts visibles**. Les fichiers PNG résultants peuvent ensuite être glissés/déposés sur l'IDE. Cela chargera le programme intégré, prêt à être utilisé.   
 Voici une image du programme Blink qui intègre le code réel. Faites-la glisser vers l'IDE.  
- ![](/fr/ide_user_guide/code_blinkprogram.png)
+ ![](/images/fr/ide_user_guide/code_blinkprogram.png)
 
 **REMARQUE :** Toutes les options ci-dessus préserveront les bibliothèques utilisées par les programmes et les restaureront lors du chargement.
 
@@ -323,7 +323,7 @@ Une fois qu'un projet est prêt, il doit être enregistré sur votre PC.
 
 La sélection de **Enregistrer** affichera une boîte de dialogue de fichier système, dans laquelle vous pourrez donner un nom au programme, attribuer un emplacement et l'enregistrer sur votre PC.
 
-![](/fr/ide_user_guide/menu_file_save_75p.png)
+![](/images/fr/ide_user_guide/menu_file_save_75p.png)
 
 > Il n'y a pas d'emplacement ou d'option d'enregistrement de fichier préconfiguré dans MicroBlocks.  
 >  La désignation des emplacements de fichiers sur le PC relève de votre responsabilité.  
@@ -332,9 +332,9 @@ La sélection de **Enregistrer** affichera une boîte de dialogue de fichier sys
 {.is-warning}
 
 ## Fichier Avancé  
-![](/fr/ide_user_guide/icon_file.png)
+![](/images/fr/ide_user_guide/icon_file.png)
 
-![](/fr/ide_user_guide/menu_fileadv_zoom.png)
+![](/images/fr/ide_user_guide/menu_fileadv_zoom.png)
 
 ### Copier l'URL du projet dans le presse-papiers
 
@@ -387,14 +387,14 @@ Cette sélection permet de le faire.
 
 Elle affichera une fenêtre de dialogue, dans laquelle le nom de la bibliothèque peut être attribué et enregistré. Le nouveau fichier aura une extension UBL.
 
-![](/fr/ide_user_guide/menu_file_explib.png)
+![](/images/fr/ide_user_guide/menu_file_explib.png)
 
 > Pour plus d'informations spécifiques sur **comment créer une bibliothèque**, reportez-vous à l'élément du menu WIKI : **Créer une nouvelle bibliothèque**.
 {.is-info}
 
 ## Nom du projet
 
-![](/fr/ide_user_guide/menu_iconbar_projectname.jpg)
+![](/images/fr/ide_user_guide/menu_iconbar_projectname.jpg)
 
 Affiche le nom du projet dans la zone de scripts.  
  Le nom du projet est généralement attribué lorsqu'un projet est enregistré sur un PC. Lors du chargement suivant, ce nom sera affiché ici.
@@ -403,7 +403,7 @@ Cependant, lorsque les projets sont chargés sur un microcontrôleur, le nom du 
 
 ## Indicateur de synchronisation
 
-![](/fr/ide_user_guide/menu_iconbar_synch.png)
+![](/images/fr/ide_user_guide/menu_iconbar_synch.png)
 
 À mesure que de nouveaux programmes sont chargés dans l'IDE ou que des scripts existants sont modifiés, cet indicateur montre la progression de la synchronisation avec la carte à microcontrôleur connectée. Normalement, il s'agit d'un processus très rapide et l'icône n'est pas visible. Cependant, lorsque des scripts / bibliothèques nouveaux ou supplémentaires sont chargés dans l'IDE ou que l'un des blocs existants est modifié, cet indicateur peut apparaître et afficher la progression de la synchronisation des blocs avec la carte à microcontrôleur connectée.
 
@@ -412,13 +412,13 @@ Cependant, lorsque les projets sont chargés sur un microcontrôleur, le nom du 
 
 ## Graphique
 
-![](/fr/ide_user_guide/menu_iconbar_graph.png)
+![](/images/fr/ide_user_guide/menu_iconbar_graph.png)
 
 **Graphique** ouvre une fenêtre graphique utilisée par le bloc **graph** pour tracer des données. (Pour plus de détails, voir la description du [bloc Graph](/fr/reference_manual/output#graph) dans le manuel de référence.)
 
 ## Connexion
 
-![](/fr/ide_user_guide/menu_iconbar_connect.png)
+![](/images/fr/ide_user_guide/menu_iconbar_connect.png)
 
 L'**icône Connexion** permet d'afficher un menu qui répertorie les différentes options de connectivité prises en charge :
 
@@ -426,7 +426,7 @@ L'**icône Connexion** permet d'afficher un menu qui répertorie les différente
 - **connecter (BLE)** - les appareils avec **prise en charge de la connectivité BLE**,
 - **ouvrir Boardie** - notre nouvel appareil virtuel **BOARDIE**.
 
-![](/fr/ide_user_guide/menu_connect.png)
+![](/images/fr/ide_user_guide/menu_connect.png)
 
 Il existe également l'option **Ouvrir Boardie** pour se connecter à la carte virtuelle Boardie.
 
@@ -437,7 +437,7 @@ Depuis la **version pilote 1.2.52 VM 216 (janv. 2024)**, MicroBlocks a commencé
 
 Lorsque vous cliquez sur **connecter (USB)**, un menu des ports USB du système s'affiche, avec la liste de tous les appareils connectés en USB sur le PC.
 
-![](/fr/ide_user_guide/menu_connect-usb.png)
+![](/images/fr/ide_user_guide/menu_connect-usb.png)
 
 La sélection d'une entrée et le clic sur **Connecter** établiront une connexion avec la carte correspondante.
 
@@ -445,18 +445,18 @@ La sélection d'une entrée et le clic sur **Connecter** établiront une connexi
 
 Lorsque vous cliquez sur **connecter (BLE)**, un menu des ports BLE du système s'affiche, avec la liste de tous les appareils à portée du PC sur lesquels un micrologiciel BLE est chargé.
 
-![](/fr/ide_user_guide/menu_connect-ble.png)
+![](/images/fr/ide_user_guide/menu_connect-ble.png)
 
 Notez le **code à trois lettres** affiché avec l'entrée MicroBlocks :
 
-![](/fr/ide_user_guide/menu_connect-ble-detail.png)
+![](/images/fr/ide_user_guide/menu_connect-ble-detail.png)
 
 **YZM - Paired** indique qu'un microcontrôleur doté d'un micrologiciel compatible BLE a été détecté et annoté pour vous. S'il y a plusieurs appareils dotés de capacités similaires, ils seront tous répertoriés ici avec différents codes à trois lettres attribués.
 
 **Remarque :** La vidéo ci-dessous provient d'un appareil avec un identifiant BLE différent (HAP), par opposition à celui mentionné dans la description ci-dessus (YZM).
 
 <video controls>
-  <source type="video/mp4" src="/fr/ide_user_guide/blename.mp4">
+  <source type="video/mp4" src="/images/fr/ide_user_guide/blename.mp4">
 </video>
 
 Vidéo Adobe
@@ -468,11 +468,11 @@ La sélection d'une entrée et le clic sur **Associer** (Pair) établiront une c
 ### Connexion établie
 
 Une fois la connexion réussie, l'icône USB se transforme en une icône avec un fond circulaire vert :  
- ![](/fr/ide_user_guide/icon_usb_connected.png).
+ ![](/images/fr/ide_user_guide/icon_usb_connected.png).
 
 Une autre façon de confirmer l'état de la connexion de MicroBlocks consiste à cliquer sur l'onglet du navigateur pour l'IDE MicroBlocks. Selon la connectivité USB ou BLE établie, vous verrez l'un des deux affichages ci-dessous :
 
-![g](/fr/ide_user_guide/menu_connect-usb-detail.png) ![](/fr/ide_user_guide/menu_connect-ble-detail2.png)
+![g](/images/fr/ide_user_guide/menu_connect-usb-detail.png) ![](/images/fr/ide_user_guide/menu_connect-ble-detail2.png)
 
 Il est important de prêter attention à l'état de cette icône. MicroBlocks dispose de nombreux processus automatisés internes pour vous faciliter la vie lorsque vous travaillez dans l'éditeur. La mise à jour et la synchronisation automatiques du code du projet sur l'appareil connecté en font partie. Cela n'est possible que lorsque l'icône est en mode vert.
 
@@ -495,7 +495,7 @@ Avec l'avantage de la distance survient un nouveau problème : alimenter le micr
 
 Nous présentons plusieurs options de connexion de batterie ci-dessous :
 
-![](/fr/ide_user_guide/mbpower-aaa_batterybox.png) ![](/fr/ide_user_guide/mbpower-18650.jpg) ![](/fr/ide_user_guide/mbpower-barreljack.png)
+![](/images/fr/ide_user_guide/mbpower-aaa_batterybox.png) ![](/images/fr/ide_user_guide/mbpower-18650.jpg) ![](/images/fr/ide_user_guide/mbpower-barreljack.png)
 
 Si vous ne vous êtes jamais connecté via BLE auparavant, il est possible que le micrologiciel de votre appareil ne dispose pas de la prise en charge BLE configurée. Par conséquent, vous devez mettre à jour votre micrologiciel vers la version minimale indiquée ci-dessus. Cette mise à jour du micrologiciel doit se faire via une connexion USB.
 
@@ -505,7 +505,7 @@ Une fois que vous aurez mis à jour votre carte pour prendre en charge le BLE, t
 
 ## Boutons Démarrer / Arrêter
 
-![](/fr/ide_user_guide/menu_iconbar_runstop.png)
+![](/images/fr/ide_user_guide/menu_iconbar_runstop.png)
 
 À l'extrémité droite de la barre de menus principale se trouvent les deux icônes **Démarrer** et **Arrêter**, qui servent à contrôler l'exécution du programme.
 
@@ -523,7 +523,7 @@ Le projet chargé sur votre carte reste intact. En fait, vous pouvez la déconne
 
 ## Ouvrir Boardie
 
-![](/fr/ide_user_guide/boardiescrn.png)
+![](/images/fr/ide_user_guide/boardiescrn.png)
 
 Boardie est la nouvelle fonctionnalité de carte virtuelle de MicroBlocks. Désormais, même sans carte physique connectée à l'ordinateur, il est possible d'explorer la programmation avec MicroBlocks en utilisant Boardie.
 
@@ -583,28 +583,28 @@ Les **raccourcis clavier** sont utilisés avec les combinaisons des touches **CO
 Comme mentionné ci-dessus, le mouvement par glisser-déposer des blocs est très familier à presque tous ceux qui ont passé du temps avec des environnements de développement par blocs (Scratch, SNAP!, MakeCode, etc.).
 
 <video width="320" loop autoplay>
-  <source type="video/mp4" src="/fr/ide_user_guide/dragdrop.mp4">
+  <source type="video/mp4" src="/images/fr/ide_user_guide/dragdrop.mp4">
 </video>
 
 Ce qui est différent et très agréable dans MicroBlocks, c'est qu'un bloc sur lequel vous cliquez obtient une belle **ombre portée** qui le met en valeur par rapport à l'arrière-plan. Cet **effet 3D** permet de percevoir facilement que le bloc ciblé est en fait en mouvement, **flottant** au-dessus de la surface de la zone de scripts, même au-dessus d'autres blocs de script.
 
-![](/fr/ide_user_guide/menu_op_float.png)
+![](/images/fr/ide_user_guide/menu_op_float.png)
 
 ### aimantation des blocs
 
 À mesure que des blocs simples ou des groupes de blocs déplacés avec la souris s'approchent d'autres blocs à proximité, une **ligne jaune horizontale** apparaît, désignant un point d'aimantation (d'accrochage).
 
-![](/fr/ide_user_guide/menu_op_snap.png)
+![](/images/fr/ide_user_guide/menu_op_snap.png)
 
 Si vous relâchez la souris à ce moment-là, les blocs sous la souris s'**aimanteront** aux blocs situés de l'autre côté de la ligne jaune.
 
-![](/fr/ide_user_guide/menu_op_snapped.png)
+![](/images/fr/ide_user_guide/menu_op_snapped.png)
 
 ## Menu contextuel (clic droit) des blocs
 
 Un clic droit sur n'importe quel bloc au sein d'un groupe de blocs (script) affichera un **menu au niveau du bloc**.
 
-![](/fr/ide_user_guide/menu_op_blockmenu.png)
+![](/images/fr/ide_user_guide/menu_op_blockmenu.png)
 
 Le contenu de ce menu dépendra du réglage du **mode avancé**.
 
@@ -616,18 +616,18 @@ Certains blocs (blocs en C, blocs SI/IF) peuvent contenir un ensemble d'autres b
  Lorsque la duplication est appliquée à l'un de ces blocs, le groupe entier est dupliqué.  
  Dans l'exemple ci-dessous, le bloc en C **répéter** (`repeat`) est dupliqué, et la duplication crée une copie complète du bloc `repeat` et des blocs qu'il contient.
 
-![](/fr/ide_user_guide/menu_op_dup.png)
+![](/images/fr/ide_user_guide/menu_op_dup.png)
 
 ### tout dupliquer
 
 Cette option est similaire à dupliquer, à la différence qu'elle duplique tous les blocs situés sous celui sélectionné.  
  D'après l'exemple que nous utilisons, cliquer sur le bloc **repeat** et sélectionner tout dupliquer dupliquera le bloc `repeat` et tous les blocs en dessous.
 
-![](/fr/ide_user_guide/code_menu_op_dupall.png)
+![](/images/fr/ide_user_guide/code_menu_op_dupall.png)
 
 Là encore, le point à retenir est que si les « blocs en dessous » se trouvent uniquement à l'intérieur d'un bloc en C, alors « tout dupliquer » est limité à ce bloc en C.
 
-![](/fr/ide_user_guide/code_menu_op_dupallinc.png)
+![](/images/fr/ide_user_guide/code_menu_op_dupallinc.png)
 
 Le deuxième exemple montre ce qui se passe lorsque vous cliquez sur le premier bloc à l'intérieur du bloc `repeat`.  
  Seuls les blocs à l'intérieur du bloc `repeat` sont dupliqués, mais pas le bloc `repeat` englobant.
@@ -638,11 +638,11 @@ L'un des inconvénients de la programmation par blocs est qu'il est assez fastid
 
 MicroBlocks est l'un des rares IDE qui gère cela très élégamment, en fournissant un moyen d'**extraire** un bloc d'un groupe de blocs.
 
-![](/fr/ide_user_guide/menu_op_extract.png)
+![](/images/fr/ide_user_guide/menu_op_extract.png)
 
 Lorsque vous cliquez dessus, le bloc cible (ou groupe de blocs) sera extrait et attaché au pointeur de la souris pour être déplacé et placé ailleurs.
 
-![menu_op_extracted.png](/fr/ide_user_guide/menu_op_extracted.png)
+![menu_op_extracted.png](/images/fr/ide_user_guide/menu_op_extracted.png)
 
 > Notez que le processus d'extraction n'est ni réversible ni annulable. Essayez de mémoriser le point d'extraction par sécurité.
 {.is-info}
@@ -664,7 +664,7 @@ Cette opération possède une paire associée, **copier tous les scripts dans le
 
 C'est une fonctionnalité principalement utilisée pour intégrer des programmes MicroBlocks dans des compositions de pages web, car le format est encodé en URL. Voici un exemple du programme utilisé ci-dessus :
 
-![](/fr/ide_user_guide/code_menu_op_url_sample.png)
+![](/images/fr/ide_user_guide/code_menu_op_url_sample.png)
 
 Et voici le même programme enregistré au format URL :
 
@@ -691,9 +691,9 @@ Comme pour l'autre option « enregistrer une image du script », celle-ci crée 
 
 Voici une séquence d'images démontrant cette opération.
 
-![](/fr/ide_user_guide/menu_op_saveresult1.png)
+![](/images/fr/ide_user_guide/menu_op_saveresult1.png)
 
-![](/fr/ide_user_guide/menu_op_saveresult2.png)
+![](/images/fr/ide_user_guide/menu_op_saveresult2.png)
 
 Une boîte de dialogue de fichier système s'affiche et vous pouvez désigner l'emplacement d'enregistrement sur votre PC.
 
@@ -702,13 +702,13 @@ Une boîte de dialogue de fichier système s'affiche et vous pouvez désigner l'
 
 Découvrez cette version de l'exemple utilisé jusqu'à présent.
 
-![](/fr/ide_user_guide/code_menu_op_saveresloop.png)
+![](/images/fr/ide_user_guide/code_menu_op_saveresloop.png)
 
 Comme il y a une **boucle infinie (`forever`) avant l'affichage `say`**, le script ne se termine jamais, le message `say` n'est jamais affiché et l'opération **enregistrer une image du script avec résultat** ne parvient jamais à enregistrer l'image.
 
 Regardez maintenant cette version de l'exemple :
 
-![](/fr/ide_user_guide/code_menu_op_saveresloop2.png) ![menu_op_saveresult3.png](/fr/ide_user_guide/menu_op_saveresult3.png)
+![](/images/fr/ide_user_guide/code_menu_op_saveresloop2.png) ![menu_op_saveresult3.png](/images/fr/ide_user_guide/menu_op_saveresult3.png)
 
 L'image de gauche est le code du script. L'image de droite est le résultat de l'exécution tel qu'il apparaît dans l'IDE pendant l'exécution réelle.
 
@@ -721,13 +721,13 @@ Lorsque ce script s'exécute, il rencontre le premier **say** et affiche le rés
 
 Vous ne verrez cette opération que si **afficher les blocs avancés** dans le menu MicroBlocks est sélectionné.
 
-![](/fr/ide_user_guide/menu_op_instructions.png)
+![](/images/fr/ide_user_guide/menu_op_instructions.png)
 
 ### afficher les octets compilés
 
 Vous ne verrez cette opération que si **afficher les blocs avancés** dans le menu MicroBlocks est sélectionné.
 
-![](/fr/ide_user_guide/menu_op_compiled.png)
+![](/images/fr/ide_user_guide/menu_op_compiled.png)
 
 La partie la plus importante de cette information est la première ligne, où le nombre d'octets compilés est affiché. Cette information est importante, car les scripts MicroBlocks ont une limitation de taille en raison de la taille limitée de la mémoire des microcontrôleurs. La taille maximale en octets compilés pour un script ne doit pas dépasser 1000 octets.
 
@@ -735,7 +735,7 @@ La partie la plus importante de cette information est la première ligne, où le
 
 Cette opération répertorie toutes les occurrences du bloc sélectionné dans l'ensemble du script, y compris les blocs personnalisés et les bibliothèques.
 
-![](/fr/ide_user_guide/findusers.png)
+![](/images/fr/ide_user_guide/findusers.png)
 
 Lorsque vous cliquez sur un élément de la liste de résultats affichant les occurrences, la section de programme spécifique contenant ce bloc particulier s'affiche et le bloc clignote quelques fois avant de s'arrêter.
 
@@ -743,11 +743,11 @@ Lorsque vous cliquez sur un élément de la liste de résultats affichant les oc
 
 Deux versions spéciales du bloc « trouver » sont utilisées conjointement avec les variables : **accesseurs et modificateurs.** Lorsque vous faites un clic droit sur une variable, le menu suivant s'affiche avec les options de recherche.
 
-![](/fr/ide_user_guide/menu_vars_find.png)
+![](/images/fr/ide_user_guide/menu_vars_find.png)
 
 Cette opération répertorie toutes les occurrences d'utilisation du bloc variable dans l'ensemble du script, y compris les blocs personnalisés et les bibliothèques.
 
-![](/fr/ide_user_guide/findaccessors.png)
+![](/images/fr/ide_user_guide/findaccessors.png)
 
 Lorsque vous cliquez sur un élément de la liste de résultats affichant les occurrences, la section de programme spécifique contenant ce bloc particulier s'affiche et le bloc clignote quelques fois avant de s'arrêter.
 
@@ -755,7 +755,7 @@ Lorsque vous cliquez sur un élément de la liste de résultats affichant les oc
 
 Cette opération répertorie toutes les occurrences du bloc variable où la valeur est modifiée dans l'ensemble du script, y compris les blocs personnalisés et les bibliothèques.
 
-![](/fr/ide_user_guide/findmodifiers.png)
+![](/images/fr/ide_user_guide/findmodifiers.png)
 
 Lorsque vous cliquez sur un élément de la liste de résultats affichant les occurrences, la section de programme spécifique contenant ce bloc particulier s'affiche et le bloc clignote quelques fois avant de s'arrêter.
 
@@ -774,23 +774,23 @@ Cela supprime le bloc ou le script cible. Les blocs ou scripts peuvent égalemen
 
 Le dernier menu que vous pouvez rencontrer en travaillant dans la zone de scripts est celui qui s'affiche lorsque vous faites un clic droit sur la surface.
 
-![](/fr/ide_user_guide/menu_op_areamenu.png)
+![](/images/fr/ide_user_guide/menu_op_areamenu.png)
 
 ### définir la taille des blocs
 
 Lorsque **définir la taille des blocs** est sélectionné, un menu de tailles de blocs s'affiche. La dernière sélection de taille de bloc utilisée sera cochée.
 
-![](/fr/ide_user_guide/menu_op_blocksizeselection.png)
+![](/images/fr/ide_user_guide/menu_op_blocksizeselection.png)
 
-![](/fr/ide_user_guide/menu_op_blocksizemenu.png)
+![](/images/fr/ide_user_guide/menu_op_blocksizemenu.png)
 
 Les tailles de blocs seront ajustées en fonction de la sélection que vous avez effectuée.
 
 Voici les résultats des sélections à 100 % et à 250 %.
 
-![](/fr/ide_user_guide/menu_op_blocksize100.png)
+![](/images/fr/ide_user_guide/menu_op_blocksize100.png)
 
-![](/fr/ide_user_guide/menu_op_blocksize250.png)
+![](/images/fr/ide_user_guide/menu_op_blocksize250.png)
 
 ### annuler le déplacement (ctrl-Z)
 
@@ -812,7 +812,7 @@ C'est la paire complémentaire de l'opération **copier dans le presse-papiers**
 
 C'est une fonctionnalité principalement utilisée pour intégrer des programmes MicroBlocks dans des compositions de pages web, car le format est encodé en URL. Voici un exemple du programme utilisé ci-dessus :
 
-![](/fr/ide_user_guide/code_menu_op_url_sample.png)
+![](/images/fr/ide_user_guide/code_menu_op_url_sample.png)
 
 Et voici le même programme enregistré au format URL :
 
@@ -832,7 +832,7 @@ C'est la version complémentaire de l'opération **enregistrer une image du scri
 
 Contrôle la taille des blocs et les résolutions des scripts enregistrés. La valeur par défaut est de 200 %.
 
-![](/fr/ide_user_guide/menu_exportedsize.png)
+![](/images/fr/ide_user_guide/menu_exportedsize.png)
 
 ---
 

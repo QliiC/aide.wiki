@@ -16,7 +16,7 @@ En général, il existe deux versions du micrologiciel dans le système MicroBlo
 
 Selon la manière dont vous choisissez d'exécuter l'éditeur MicroBlocks, le micrologiciel correspondant sera utilisé lors d'une mise à jour du micrologiciel. Dans l'image ci-dessous, nous montrons les deux différentes versions de MicroBlocks et comment vous pouvez les EXÉCUTER :
 
-![](/fr/howto/mbrunoptions.png)
+![](/images/fr/howto/mbrunoptions.png)
 
 ### Version standard
 
@@ -24,13 +24,13 @@ Le micrologiciel standard de MicroBlocks est publié environ deux fois par an. C
 
 Vous pouvez confirmer que vous exécutez la version standard en observant la barre d'adresse (URL) de votre navigateur :
 
-![](/fr/howto/mbrunstdurl.png)
+![](/images/fr/howto/mbrunstdurl.png)
 
 Une fois que vous accédez à l'IDE par cette méthode, toute mise à jour du micrologiciel que vous lancerez utilisera la version standard du micrologiciel. Cette version est considérée comme la version stable et a été largement testée et documentée.
 
 Après avoir terminé la mise à jour, vous pouvez vérifier les informations sur le niveau de version via le menu MicroBlocks (engrenage) / À propos (about) :
 
-![](/fr/howto/mbfwstd.png)
+![](/images/fr/howto/mbfwstd.png)
 
 > Pour les utilisateurs débutants et ceux qui découvrent MicroBlocks, cette option est la meilleure à utiliser. Néanmoins, certaines situations, comme la prise en charge d'un nouveau matériel, peuvent nécessiter de travailler avec les versions pilotes (Pilot).
 {.is-info}
@@ -41,7 +41,7 @@ Après avoir terminé la mise à jour, vous pouvez vérifier les informations su
 
 Vous pouvez confirmer que vous exécutez la version pilote en observant la barre d'adresse (URL) de votre navigateur :
 
-![](/fr/howto/mbrunpiloturl.png)
+![](/images/fr/howto/mbrunpiloturl.png)
 
 Une fois que vous accédez à l'IDE par cette méthode, toute mise à jour du micrologiciel que vous lancerez utilisera le micrologiciel de la version pilote. Cette version est considérée comme expérimentale et est généralement utilisée par des utilisateurs expérimentés ou nécessitant la prise en charge de fonctionnalités matérielles et/ou logicielles spécifiques.
 
@@ -49,19 +49,19 @@ La documentation de ces fonctionnalités est réalisée au fur et à mesure et p
 
 Après avoir terminé la mise à jour, vous pouvez vérifier les informations sur le niveau de version via le menu MicroBlocks (engrenage) / À propos (about) :
 
-![](/fr/howto/mbfwpilot.png)
+![](/images/fr/howto/mbfwpilot.png)
 
 ## Installer le micrologiciel (Firmware) MicroBlocks
 
 Pour installer le micrologiciel MicroBlocks sur votre microcontrôleur, lancez MicroBlocks et, depuis le menu MicroBlocks (engrenage), sélectionnez « install firmware on board » (installer le micrologiciel sur la carte) :
 
-![](/fr/howto/mbupdatefw.png)
+![](/images/fr/howto/mbupdatefw.png)
 
 ### Connexion à votre appareil
 
 Selon les cas, un menu de sélection d'appareil peut vous être présenté pour que vous puissiez choisir.
 
-![](/fr/ide_user_guide/menu_opts_boardtypes.png)
+![](/images/fr/ide_user_guide/menu_opts_boardtypes.png)
 
 Après avoir sélectionné votre type de microcontrôleur, différents messages vous invitant à effectuer d'autres actions s'afficheront.
 
@@ -73,7 +73,7 @@ Différents microcontrôleurs nécessitent différentes méthodes de préparatio
 
 Voici un exemple d'invite pour l'appareil Adafruit CLUE, demandant à l'utilisateur de mettre la carte en mode de mise à jour du micrologiciel :
 
-![](/fr/ide_user_guide/menu_opts_updfw.png)
+![](/images/fr/ide_user_guide/menu_opts_updfw.png)
 
 Lorsque vous cliquez sur OK, la fenêtre de dialogue d'enregistrement de fichier système s'affiche, positionnée sur le lecteur qui représente le micro-appareil connecté à votre PC, prête à enregistrer le fichier **firmware**.
 
@@ -83,7 +83,7 @@ Veuillez noter que différents micro-appareils peuvent avoir différentes repré
  **PICO-W** apparaîtra comme RPI-RP2 (D:)  
  **CLUE** apparaîtra comme CLUEBOOT (D:)
 
-![](/fr/howto/mbfwwinsave.png)
+![](/images/fr/howto/mbfwwinsave.png)
 
 L'image ci-dessus montre comment un micro:bit apparaît en tant que lecteur dans l'environnement WIN11.  
  La lettre de lecteur (F:) affichée à côté de MICROBIT peut être différente sur votre système.
@@ -91,33 +91,33 @@ L'image ci-dessus montre comment un micro:bit apparaît en tant que lecteur dans
 Sélectionner **Enregistrer** (Save) dans la boîte de dialogue placera le fichier du micrologiciel sur le lecteur désigné qui représente votre microcontrôleur.
 
 > Il est possible que le processus de téléchargement ne se déroule pas comme décrit et qu'un motif de **visage triste** s'affiche sur le panneau LED du micro:bit.   
-> ![](/fr/howto/pbmb-fwsadface.jpg)  
+> ![](/images/fr/howto/pbmb-fwsadface.jpg)  
 >  Si cela se produit, téléchargez simplement le fichier du micrologiciel dans un répertoire de votre choix, puis glissez-déposez le fichier `firmware.hex` sur le lecteur MICROBIT de votre PC.
 {.is-warning}
 
 Pour certaines cartes, par exemple la CLUE, d'autres messages de progression peuvent s'afficher :
 
-![](/fr/ide_user_guide/menu_opts_updfw2.png)
+![](/images/fr/ide_user_guide/menu_opts_updfw2.png)
 
 D'autres micro-appareils n'apparaissent pas comme des lecteurs système et utilisent un mécanisme de téléchargement différent pour mettre à jour le micrologiciel embarqué. Habituellement, ces cartes nécessitent que vous vous connectiez à leurs ports COM USB depuis un menu système.
 
-![](/fr/howto/menu_connect-usb.png)
+![](/images/fr/howto/menu_connect-usb.png)
 
 ### Indicateur de progression
 
 Pour ces microcontrôleurs, vous pouvez voir un indicateur de progression pendant que leur programme spécial de chargement de micrologiciel met à jour la carte :
 
-![](/fr/howto/fwupdateprogress.png)
+![](/images/fr/howto/fwupdateprogress.png)
 
 ### Reconnexion après la mise à jour
 
 Pendant la mise à jour du micrologiciel, l'icône de connexion (USB) sera éteinte. Une fois la mise à jour terminée, la connectivité entre le micro-appareil et le port USB doit être rétablie. Vous verrez des messages comme ceux illustrés ci-dessous.
 
-![](/fr/howto/reconnectboard.png) ![](/fr/ide_user_guide/menu_opts_updfw3.png)
+![](/images/fr/howto/reconnectboard.png) ![](/images/fr/ide_user_guide/menu_opts_updfw3.png)
 
 Une fois le micrologiciel installé, cliquez sur l'icône USB pour vous connecter ; un cercle vert devrait apparaître pour indiquer que la carte est connectée.
 
-![](/fr/howto/icon_usb_connected.png)
+![](/images/fr/howto/icon_usb_connected.png)
 
 Cela peut prendre quelques secondes. Dans de rares cas, vous devrez peut-être débrancher et rebrancher la carte.
 
@@ -125,10 +125,10 @@ Cela peut prendre quelques secondes. Dans de rares cas, vous devrez peut-être d
 
 Pour vérifier que tout fonctionne, vous pouvez essayer ce qui suit sur les cartes dotées d'un écran LED :
 
-![](/fr/howto/setuserled.png) ![](/fr/extension_libraries/picobricks-mb/pbmb-userled.png)
+![](/images/fr/howto/setuserled.png) ![](/images/fr/extension_libraries/picobricks-mb/pbmb-userled.png)
 
 La LED centrale de la rangée supérieure de votre micro:bit devrait s'allumer, montrant que la carte est connectée et que votre script fonctionne.
 
 Sur les cartes sans panneau LED, il peut y avoir une LED unique qui servira au même usage. Voici à quoi cela ressemble sur un RPI-PICOw.
 
-![](/fr/howto/picowledon.png)
+![](/images/fr/howto/picowledon.png)
